@@ -1,0 +1,107 @@
+{
+ "schema": 1,
+ "name": "wine-console",
+ "wine": "10.0",
+ "files": [
+  {
+   "path": "unix_min.wasm",
+   "size": 443766,
+   "sha256": "e1704e8e168526f514961543a8fac7deb8748638573d1eacfa57793379f9e72f"
+  },
+  {
+   "path": "wsrv.wasm",
+   "size": 771793,
+   "sha256": "f109b1a5aa0af26fd66d06633561b85546bd45194d3b1baf7b21785a3dc1f94d"
+  },
+  {
+   "path": "i386-windows/ntdll.dll",
+   "size": 3311552,
+   "sha256": "8026860f4e619cccb7d5646f1b89471251aebb7337d2be6184424c56703d2503"
+  },
+  {
+   "path": "i386-windows/kernel32.dll",
+   "size": 1992287,
+   "sha256": "409d0a0577fcd78f8a35cf4387d4a997ec0e614d80fbbb618ccaa0e805af1f13"
+  },
+  {
+   "path": "i386-windows/kernelbase.dll",
+   "size": 6223773,
+   "sha256": "16bc6c8fac91241390e2de1056a68b89400cc64bb5a58c67079871fdcd833af2"
+  },
+  {
+   "path": "i386-windows/msvcrt.dll",
+   "size": 3142961,
+   "sha256": "c2ed23f13bad54ab141a0d823271fabfd3743f3f2b33bee51905ccb94a3ae498"
+  },
+  {
+   "path": "i386-windows/tzres.dll",
+   "size": 528384,
+   "sha256": "50bc91713b9f693efcca2dc68e853eca8be1dccea500cc4f6ce64853bcfda1ac"
+  },
+  {
+   "path": "i386-windows/apisetschema.dll",
+   "size": 69632,
+   "sha256": "125e32543a10d7784a22b3874c068740b495d1d1ac203c1314cfd4226b490e4e"
+  },
+  {
+   "path": "nls/locale.nls",
+   "size": 771670,
+   "sha256": "a4683e84e4d55cbc95abb0aee99876e6ded86da8a818864f28733eeac9d48025"
+  },
+  {
+   "path": "nls/l_intl.nls",
+   "size": 5582,
+   "sha256": "e045c89e59d1c760252178c2432ff5227b1952d16b977275a1789e2b7daa29df"
+  },
+  {
+   "path": "nls/sortdefault.nls",
+   "size": 3379292,
+   "sha256": "8f92004f6d245648e98a5b6b206e8fdb3dfe6694251692590f5f9aae1552a943"
+  },
+  {
+   "path": "nls/normnfc.nls",
+   "size": 60578,
+   "sha256": "ab81cc1e451e99c25d5daf69cf2670f198ff7e1d56f98def6dafc994bfc2ab7d"
+  },
+  {
+   "path": "nls/c_1252.nls",
+   "size": 66082,
+   "sha256": "e2634ee32da7977d762d2d45be2053309ee718572a7d8bb0034180dc1b0b6b76"
+  },
+  {
+   "path": "nls/c_437.nls",
+   "size": 66594,
+   "sha256": "04d741575060dfcd57d8650f70e65db154944bae95e8dfbe058fadee639e21d0"
+  },
+  {
+   "path": "nls/c_20127.nls",
+   "size": 66082,
+   "sha256": "951a19ce0d3c785d12ea94cb28ce5c2c096d302e35b3fb3e8b35248a006435ba"
+  },
+  {
+   "path": "prefix/system.reg",
+   "size": 1750807,
+   "sha256": "cf5c1895d86537d0522a21fc92da47a8d65dcb11cadf10f1e53ff50df7bc726c"
+  },
+  {
+   "path": "prefix/user.reg",
+   "size": 22708,
+   "sha256": "73678526e6b7b3a22357ee8c9a66fb02a6ed31098b3ad67286e42b05a595e814"
+  },
+  {
+   "path": "prefix/userdef.reg",
+   "size": 4026,
+   "sha256": "0c659204f9fa186c53b961426ed458d002c5838ad2495262cfa4c69be12ab1b3"
+  },
+  {
+   "path": "prefix/boot_volatile_machine.reg",
+   "size": 355245,
+   "sha256": "b4fa654697fd0962105b2352a725c8ffc97fc10a74ffb9074148073e2c1c1b48"
+  },
+  {
+   "path": "prefix/boot_volatile_user.reg",
+   "size": 2589,
+   "sha256": "a4ebb52719a16b48b506aba4ff6c212f991e4b9e974356322586c0d0fa200816"
+  }
+ ]
+}

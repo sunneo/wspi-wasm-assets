@@ -6273,7 +6273,7 @@ WINE REGISTRY Version 2
 
 [System\\ControlSet001\\Control\\ComputerName\\ActiveComputerName] 1797092081
 #time=1dd8a52cbb7050c
-"ComputerName"="WASM-WINE"
+"ComputerName"="wineSP1-BUILD"
 
 [System\\ControlSet001\\Control\\ContentIndex] 1797092081
 #time=1dd8a52cbb7050c

@@ -5,13 +5,13 @@
  "files": [
   {
    "path": "unix_min.wasm",
-   "size": 443766,
-   "sha256": "e1704e8e168526f514961543a8fac7deb8748638573d1eacfa57793379f9e72f"
+   "size": 2284111,
+   "sha256": "fa01057f93b09ddd0761dd8f4ab38cc05948aa00415ee863fb7fdeb8d71f1e59"
   },
   {
    "path": "wsrv.wasm",
-   "size": 771793,
-   "sha256": "f109b1a5aa0af26fd66d06633561b85546bd45194d3b1baf7b21785a3dc1f94d"
+   "size": 773607,
+   "sha256": "fa57867ee16e4055c56725d1a557967d53216001eab6fc5f7012b3d83d818092"
   },
   {
    "path": "i386-windows/ntdll.dll",
@@ -42,6 +42,66 @@
    "path": "i386-windows/apisetschema.dll",
    "size": 69632,
    "sha256": "125e32543a10d7784a22b3874c068740b495d1d1ac203c1314cfd4226b490e4e"
+  },
+  {
+   "path": "i386-windows/win32u.dll",
+   "size": 368557,
+   "sha256": "a6745e32ace05faf543cdb016b35e3cbabf51053a954df7201c1f1ece6d33137"
+  },
+  {
+   "path": "i386-windows/user32.dll",
+   "size": 5754193,
+   "sha256": "0af105927fcc9633a174988029d5a71fe09b3edb9d618dbd0bd671061a8462e4"
+  },
+  {
+   "path": "i386-windows/gdi32.dll",
+   "size": 2567201,
+   "sha256": "df0512ef990c20983327619d7ed389b7da2fabb7da4d2719fc6049f5a218e8b3"
+  },
+  {
+   "path": "i386-windows/imm32.dll",
+   "size": 493905,
+   "sha256": "89d7fb99191bc8db142d77231c85eb606a92b2b8d3bd70db561532a97a0b9b94"
+  },
+  {
+   "path": "i386-windows/advapi32.dll",
+   "size": 1192460,
+   "sha256": "9ee2b0d17a58d141d6a607fd600cbb74568c0e8af6763e78823c332d44b7d55f"
+  },
+  {
+   "path": "i386-windows/sechost.dll",
+   "size": 523082,
+   "sha256": "dbcb31633ac9d8ed1aac01fe1f2686169a208bfa9d872cad2c46413817c1aac1"
+  },
+  {
+   "path": "i386-windows/rpcrt4.dll",
+   "size": 2684489,
+   "sha256": "f49a4935c0e286965f7f1960df1f71c3b5d105f7a1b966d9b39e9a1618a5d28a"
+  },
+  {
+   "path": "i386-windows/ucrtbase.dll",
+   "size": 3731204,
+   "sha256": "e947cd8083bfb45cb97f69c0bafdf684a33e05c9072dd263a5faf6d5c6dd82ed"
+  },
+  {
+   "path": "i386-windows/ole32.dll",
+   "size": 3738966,
+   "sha256": "49aa4334019c22f6db53a09618eeb3fa2a037abc8bf018546a4c5773b4521d8e"
+  },
+  {
+   "path": "i386-windows/combase.dll",
+   "size": 1698818,
+   "sha256": "8b357d1ea56150511680f2120842526b6c706fb4db68116fc15ba704f3a219d5"
+  },
+  {
+   "path": "i386-windows/coml2.dll",
+   "size": 524852,
+   "sha256": "54859933444f3764e5110564995184615cf633b6cd26058442f2b9c9a9425768"
+  },
+  {
+   "path": "i386-windows/uxtheme.dll",
+   "size": 753701,
+   "sha256": "a2dfaeabe2eb479f779aae1c6550223ea10bda5a69420f4d8209a88f03c6a79b"
   },
   {
    "path": "nls/locale.nls",
@@ -95,8 +155,8 @@
   },
   {
    "path": "prefix/boot_volatile_machine.reg",
-   "size": 355245,
-   "sha256": "b4fa654697fd0962105b2352a725c8ffc97fc10a74ffb9074148073e2c1c1b48"
+   "size": 355249,
+   "sha256": "db095b89ee0c4821e2da2ce6c6208620da1a62b5ab82aa5c7568b40caa2c13b0"
   },
   {
    "path": "prefix/boot_volatile_user.reg",

@@ -1,0 +1,99 @@
+WINE REGISTRY Version 2
+;; boot-time volatile keys (wineboot) relative to REGISTRY\\User\\<sid>（HKCU）
+
+#arch=win32
+
+[AppEvents] 1797155518
+#time=1dd8a52cbb7050c
+
+[AppEvents\\Schemes] 1797155518
+#time=1dd8a52cbb7050c
+
+[AppEvents\\Schemes\\Apps] 1797155518
+#time=1dd8a52cbb7050c
+
+[AppEvents\\Schemes\\Apps\\Explorer] 1797155518
+#time=1dd8a52cbb7050c
+
+[AppEvents\\Schemes\\Apps\\Explorer\\Navigating] 1797155518
+#time=1dd8a52cbb7050c
+
+[Control Panel] 1797155518
+#time=1dd8a52cbb7050c
+
+[Control Panel\\Accessibility] 1797155518
+#time=1dd8a52cbb7050c
+
+[Control Panel\\International\\🌎🌏🌍] 1797155518
+#time=1dd8a52cbb7050c
+"Currencies"="USD"
+
+[Keyboard Layout] 1797155518
+#time=1dd8a52cbb7050c
+
+[Software] 1797155518
+#time=1dd8a52cbb7050c
+
+[Software\\Microsoft] 1797155518
+#time=1dd8a52cbb7050c
+
+[Software\\Microsoft\\Internet Explorer] 1797155518
+#time=1dd8a52cbb7050c
+
+[Software\\Microsoft\\Windows] 1797155518
+#time=1dd8a52cbb7050c
+
+[Software\\Microsoft\\Windows\\CurrentVersion] 1797155518
+#time=1dd8a52cbb7050c
+
+[Software\\Microsoft\\Windows\\CurrentVersion\\Explorer] 1797155518
+#time=1dd8a52cbb7050c
+
+[Software\\Microsoft\\Windows\\CurrentVersion\\ThemeManager\\Control Panel] 1797155518
+#time=1dd8a52cbb7050c
+
+[Software\\Microsoft\\Windows\\Shell] 1797155518
+#time=1dd8a52cbb7050c
+
+[Software\\Microsoft\\Windows\\Shell\\Associations] 1797155518
+#time=1dd8a52cbb7050c
+
+[Software\\Microsoft\\Windows\\Shell\\Associations\\UrlAssociations] 1797155518
+#time=1dd8a52cbb7050c
+
+[Software\\Microsoft\\Windows\\Shell\\Associations\\UrlAssociations\\ftp] 1797155518
+#time=1dd8a52cbb7050c
+
+[Software\\Microsoft\\Windows\\Shell\\Associations\\UrlAssociations\\http] 1797155518
+#time=1dd8a52cbb7050c
+
+[Software\\Microsoft\\Windows\\Shell\\Associations\\UrlAssociations\\https] 1797155518
+#time=1dd8a52cbb7050c
+
+[Software\\Microsoft\\Windows NT] 1797155518
+#time=1dd8a52cbb7050c
+
+[Software\\Microsoft\\Windows NT\\CurrentVersion] 1797155518
+#time=1dd8a52cbb7050c
+
+[Software\\Wine] 1797155518
+#time=1dd8a52cbb7050c
+
+[Software\\Wine\\FileOpenAssociations] 1797155518
+#time=1dd8a52cbb7050c
+
+[Software\\Wine\\Temporary System Parameters] 1797155518
+#time=1dd8a52cbb7050c
+
+[Software\\Wine\\Temporary System Parameters\\Control Panel] 1797155518
+#time=1dd8a52cbb7050c
+
+[Software\\Wine\\Temporary System Parameters\\Control Panel\\Colors] 1797155518
+#time=1dd8a52cbb7050c
+
+[Software\\Wine\\Temporary System Parameters\\Control Panel\\Desktop] 1797155518
+#time=1dd8a52cbb7050c
+
+[Software\\Wine\\Temporary System Parameters\\Control Panel\\Desktop\\WindowMetrics] 1797155518
+#time=1dd8a52cbb7050c
+

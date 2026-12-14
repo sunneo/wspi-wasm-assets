@@ -1,0 +1,86 @@
+{
+  "program": "winemine",
+  "version": "Wine 10.0 programs/winemine（source）",
+  "build": {
+    "toolchain": "i686-w64-mingw32-gcc（WSL Ubuntu-22.04）",
+    "cmd": "i686-w64-mingw32-windres winemine.rc -O coff -o wm.res && i686-w64-mingw32-gcc -Os -s -mwindows -municode -I. -include wine/debug.h main.c dialog.c wm.res -o winemine.exe -lgdi32 -luser32 -lcomctl32 -lshell32",
+    "note": "wine/debug.h 與 ARRAY_SIZE 為建置用墊片（src/wine_debug_shim.h，非 Wine 原檔）；WINE_TRACE／WINE_FIXME 等除錯巨集為空操作。winemine.manifest 來自 winemine.man.in（src/）。"
+  },
+  "license": "LGPL-2.1-or-later（COPYING.LIB 全文；原始碼標頭為 GNU LGPL）",
+  "imports": [
+    "ADVAPI32",
+    "COMCTL32",
+    "GDI32",
+    "KERNEL32",
+    "msvcrt",
+    "SHELL32",
+    "USER32"
+  ],
+  "files": [
+    {
+      "path": "winemine.exe",
+      "size": 102912,
+      "sha256": "e954ad8f5f8724452e122f9d1f8aeaf94220c4824326aa90d12dab4ccf13ff74"
+    },
+    {
+      "path": "COPYING.LIB",
+      "size": 26434,
+      "sha256": "e237fa56668030e928551ddd60f05df5fe957f75eab874bbd017e085ed722e7c"
+    },
+    {
+      "path": "src/dialog.c",
+      "size": 4271,
+      "sha256": "d3322d13b3232e035a7a22dde5d762c880ef2daf21b29589062de1ab3f4e6d46"
+    },
+    {
+      "path": "src/faces.bmp",
+      "size": 1558,
+      "sha256": "23cfe4327485d8824e2aa4e8208e8d731e97ca5497e47af47b756ae25756695b"
+    },
+    {
+      "path": "src/leds.bmp",
+      "size": 2274,
+      "sha256": "b358161fe6314ea097bc719ceda119dbc792cbc649699bda3ee11d0911256abe"
+    },
+    {
+      "path": "src/main.c",
+      "size": 31115,
+      "sha256": "b13790b322401a0b93ce4e04c2d47bfa7a47719e9832bfed9336bf9e33f25c43"
+    },
+    {
+      "path": "src/main.h",
+      "size": 3419,
+      "sha256": "bdf4b39f3247cf911b2461bcf39922875e821fd551c0352f9e4a25e95473f42c"
+    },
+    {
+      "path": "src/mines.bmp",
+      "size": 2166,
+      "sha256": "553bb402498875f3f1827fb2827eca79ada583866a8aef06046783affbf0cbae"
+    },
+    {
+      "path": "src/resource.h",
+      "size": 1851,
+      "sha256": "739f2b85fcd97a6dd9e095880509b48be4d8d72923cea06fd68604aa77ed79a5"
+    },
+    {
+      "path": "src/winemine.ico",
+      "size": 67842,
+      "sha256": "006fd9c01880c5c8b489033f0242f29d450c00f62b8da43ff45a2d4c02094808"
+    },
+    {
+      "path": "src/winemine.manifest",
+      "size": 719,
+      "sha256": "60552e4d26f1d41229b9cfe8fc1c8813d6ac1e714762fdbed57751a69f7e58b9"
+    },
+    {
+      "path": "src/winemine.rc",
+      "size": 4189,
+      "sha256": "318d06cedaf2cbffaa2ef2da7a1a0c36390ce1c30a7956e2aa3322a6fe366cf1"
+    },
+    {
+      "path": "src/wine_debug_shim.h",
+      "size": 366,
+      "sha256": "7c2e77c61134b7429b635985d003121e9a06968a9172edd45525b6e7a3990548"
+    }
+  ]
+}

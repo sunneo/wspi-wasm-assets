@@ -8,7 +8,7 @@ Wine 以 GNU LGPL 2.1 或更新版授權。對應原始碼為上述 tarball 加�
 |---|---|---|
 | unix_min.wasm | Wine ntdll 與 win32u 的 Unix 側（dlls/ntdll/unix、dlls/win32u）加上本專案的 wasmdrv 使用者驅動，編成 wasm32 | LGPL-2.1+ |
 | wsrv.wasm | wineserver（server/）編成 wasm32 | LGPL-2.1+ |
-| i386-windows/*.dll | Wine 內建 PE：ntdll.dll、kernel32.dll、kernelbase.dll、msvcrt.dll、tzres.dll、apisetschema.dll、win32u.dll、user32.dll、gdi32.dll、imm32.dll、advapi32.dll、sechost.dll、rpcrt4.dll、ucrtbase.dll、ole32.dll、combase.dll、coml2.dll、uxtheme.dll | LGPL-2.1+ |
+| i386-windows/*.dll | Wine 內建 PE：ntdll.dll、kernel32.dll、kernelbase.dll、msvcrt.dll、tzres.dll、apisetschema.dll、win32u.dll、user32.dll、gdi32.dll、imm32.dll、advapi32.dll、sechost.dll、rpcrt4.dll、ucrtbase.dll、ole32.dll、combase.dll、coml2.dll、uxtheme.dll、comctl32.dll、shell32.dll、shcore.dll、shlwapi.dll | LGPL-2.1+ |
 | nls/*.nls | Wine 的 NLS 資料（nls/ 由 Unicode Consortium 資料產生） | LGPL-2.1+（資料來源：Unicode License） |
 | prefix/*.reg | 以原生 wineboot 初始化的前綴登錄檔（內容由 Wine 的 wine.inf 產生） | LGPL-2.1+ |
 | fonts/LiberationSans／Serif／Mono-*.ttf | Liberation Fonts 2.1.5（Red Hat／Google；Debian fonts-liberation2）；Arial／Times New Roman／Courier New 的替代 | SIL OFL 1.1（全文：fonts/licenses/LICENSE-liberation.txt） |

@@ -104,6 +104,26 @@
    "sha256": "a5d2dee3a3bda0030eb64841f774c0d7be40cd6be6a5b5d1814f3b28122b5e7f"
   },
   {
+   "path": "i386-windows/comctl32.dll",
+   "size": 5171253,
+   "sha256": "8b2827c00de682f9b3923ae7831a7daff11a92906acf158263cddfe436f8a570"
+  },
+  {
+   "path": "i386-windows/shell32.dll",
+   "size": 13574491,
+   "sha256": "8dc4fdb48627901a7a203c1b89b8f4dc5670f947f56f810cbded3fc7adf88a8a"
+  },
+  {
+   "path": "i386-windows/shcore.dll",
+   "size": 338524,
+   "sha256": "1ee112bf9e8e142c9f971635003d0630a5675f3ed38f56b42fc5769eed0d94bd"
+  },
+  {
+   "path": "i386-windows/shlwapi.dll",
+   "size": 1381143,
+   "sha256": "0bd050621a8c3245937d968c338657a47a0b72d288fc229c4d08449b3ce7b9bb"
+  },
+  {
    "path": "nls/locale.nls",
    "size": 771670,
    "sha256": "a4683e84e4d55cbc95abb0aee99876e6ded86da8a818864f28733eeac9d48025"

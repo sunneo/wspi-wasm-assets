@@ -114,6 +114,11 @@
       "sha256": "286d6c74e84b6bd1ecf040978d60529cdf642a983a4c4e639740f0d9ed184903"
     },
     {
+      "path": "i386-windows/wineps.drv",
+      "size": 1682067,
+      "sha256": "e85d6726f4b84f32e5b779797e6aea812332fbc1ad7cdc63f65dc345a5de1add"
+    },
+    {
       "path": "i386-windows/compstui.dll",
       "size": 127694,
       "sha256": "33928952e4b64adfcb2f82464c2087cf89f0562a5dd502a0fa81d80d8c83056c"

@@ -1,0 +1,1 @@
+/* 墊片：ReactOS 的 reactos/version.rc 不在本包內，這裡給空檔案讓 #include 通過（不產生版本資源）。 */

@@ -1,0 +1,772 @@
+{
+  "program": "sol",
+  "version": "ReactOS solitaire＋cards.dll（master）",
+  "build": {
+    "toolchain": "i686-w64-mingw32-g++（WSL Ubuntu-22.04）",
+    "cmd": "見 build.sh（可重現建置）",
+    "note": "cards.dll 必須與 sol.exe 同資料夾；執行器把同資料夾的 .dll 放進 DLL 覆蓋層（檔案橋接無法映射成模組）。說明見 README.md"
+  },
+  "license": "sol.exe：GPL-2.0（依 ReactOS 頂層 COPYING）；cards.dll：LGPL-2.1；cardlib：原作者標示 Freeware、檔案無授權檔頭，隨 ReactOS（GPL-2.0 專案）一併散布，來源檔保留原樣於 src/",
+  "files": [
+    {
+      "path": "sol.exe",
+      "size": 775097,
+      "sha256": "16e2b8fb0b27132a6d93ddfa2d519639395d46b74722f549c1e5c006d2ae5b50"
+    },
+    {
+      "path": "cards.dll",
+      "size": 846414,
+      "sha256": "3beabca0ff4027c7658fe1dc066065e8862931d660110428921043473dc51a78"
+    },
+    {
+      "path": "COPYING.GPL-2.0",
+      "size": 18092,
+      "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+    },
+    {
+      "path": "COPYING.LGPL-2.1",
+      "size": 26530,
+      "sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551"
+    },
+    {
+      "path": "README.md",
+      "size": 4627,
+      "sha256": "6ff68127f025535cf3afed93ff2d29c01c7fdd3eeb3e49475919fcf5635c0b5d"
+    },
+    {
+      "path": "build.sh",
+      "size": 2294,
+      "sha256": "98403fb291e32704e143176f72dba8cfe4978c59e7a25a7ca35ad5554a733281"
+    },
+    {
+      "path": "licenses/COPYING.reactos-toplevel-GPL-2.0.txt",
+      "size": 18556,
+      "sha256": "5dd08524bb37f07b4a6f548439ffcd8ec0444bc0ae92e0fe929ea70185cdbc62"
+    },
+    {
+      "path": "licenses/GPL-2.0.txt",
+      "size": 18092,
+      "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+    },
+    {
+      "path": "licenses/LGPL-2.1.txt",
+      "size": 26530,
+      "sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551"
+    },
+    {
+      "path": "src/cardlib/CMakeLists.txt",
+      "size": 583,
+      "sha256": "a5f1cf38a3ec9e81595adfc1ca1b533038328a9076b3d983a89a7ad63f38bbdc"
+    },
+    {
+      "path": "src/cardlib/ReadMe.txt",
+      "size": 148,
+      "sha256": "64266994c2c2695d6b5e50b00cbf65426f77d48fadc85c3f881b0c19fba16181"
+    },
+    {
+      "path": "src/cardlib/card.h",
+      "size": 1539,
+      "sha256": "789dd506b3815539f17d281d705c47bc69e9c9f28dc003b7e7c8f0c4f4c3dd03"
+    },
+    {
+      "path": "src/cardlib/cardbitmaps.cpp",
+      "size": 7259,
+      "sha256": "3924948cd7d78d8edc0467ec9122149459bb1597c4ea0a1e44f74c3c8b23b2eb"
+    },
+    {
+      "path": "src/cardlib/cardbutton.cpp",
+      "size": 9867,
+      "sha256": "6a913dafe26437db79fad8f42d7756904c504a319a5fa7d7b2c7bab78966265a"
+    },
+    {
+      "path": "src/cardlib/cardbutton.h",
+      "size": 1812,
+      "sha256": "f1e40411ff6d773101fee58b269828f8549e434cfdfe746f75df2b98a8423ffa"
+    },
+    {
+      "path": "src/cardlib/cardcolor.cpp",
+      "size": 8816,
+      "sha256": "136a24ab37977aefe49246ca2276436d292c941cc8d0babb4aa3e61d33ed7c7c"
+    },
+    {
+      "path": "src/cardlib/cardcolor.h",
+      "size": 423,
+      "sha256": "0a96291055e4c6cb13b4653debf50e4d33e8921ff643fdcf26d19c26ad54b803"
+    },
+    {
+      "path": "src/cardlib/cardcount.cpp",
+      "size": 1726,
+      "sha256": "e544e698b32f03ccdcf7e57b37989d8537ef1750e2bf37db20bd1278c2a7dd1d"
+    },
+    {
+      "path": "src/cardlib/cardcount.h",
+      "size": 531,
+      "sha256": "923510c737d26cd085ad4937469f05114d641bc05fe199806a6c9e3e5c2a4082"
+    },
+    {
+      "path": "src/cardlib/cardlib.cpp",
+      "size": 2706,
+      "sha256": "7028616e1b3d362a999e54fd9343f1df3b1526e5420938aab22fc1f2a98c9195"
+    },
+    {
+      "path": "src/cardlib/cardlib.h",
+      "size": 2873,
+      "sha256": "2fbc51847b39961595605621af822ef0f080d1aa9f39c4f84ade4f84b990c7a6"
+    },
+    {
+      "path": "src/cardlib/cardregion.cpp",
+      "size": 13332,
+      "sha256": "af6dfe634006a3d50f2c810a3de25f927786ef6d5092297e15a273c059795a76"
+    },
+    {
+      "path": "src/cardlib/cardregion.h",
+      "size": 4749,
+      "sha256": "957d139de63f13e5b801c09f13ea5cc58d44c5c58e584e782472e4288c025f2e"
+    },
+    {
+      "path": "src/cardlib/cardrgndraw.cpp",
+      "size": 18223,
+      "sha256": "8957545b3b08a2524368049a68040270df352b966ebc8d5fd732aba5bcd94876"
+    },
+    {
+      "path": "src/cardlib/cardrgnmouse.cpp",
+      "size": 16471,
+      "sha256": "b272c8aac9f768079c50d566d6f597599b039d58f4c7ba5c94f939e1eeb5215f"
+    },
+    {
+      "path": "src/cardlib/cardstack.cpp",
+      "size": 4386,
+      "sha256": "271cb198ba836a649cf90a26cc89b855d8cb5678f0cb30dce9f7105556b0c6dc"
+    },
+    {
+      "path": "src/cardlib/cardstack.h",
+      "size": 963,
+      "sha256": "4fd227cfe3168966674bab97474e1984086d027ddb0ec2ab51f3b4ff3bdf15e7"
+    },
+    {
+      "path": "src/cardlib/cardwindow.cpp",
+      "size": 18054,
+      "sha256": "74bfe082ced79ce1bef5729bfbd275628d5145e41280e5ab4d70e75760f2c78c"
+    },
+    {
+      "path": "src/cardlib/cardwindow.h",
+      "size": 2671,
+      "sha256": "d54e8d8179095fdddba0d32603b5c882debe750e1da5509d7f7fdc764e54e73f"
+    },
+    {
+      "path": "src/cardlib/dropzone.cpp",
+      "size": 1353,
+      "sha256": "a6faab120a599f2e84ec3daf5552e6ec442b901663d83e8edb99d2fdfcaaed81"
+    },
+    {
+      "path": "src/cardlib/dropzone.h",
+      "size": 771,
+      "sha256": "70cd3ef1c0daba96342c35499932d2524b4daa294a3c8d677e57fc71e53164d7"
+    },
+    {
+      "path": "src/cardlib/globals.h",
+      "size": 292,
+      "sha256": "7aeb5f2ef6b267dca734fa4cae2703ba4f89d0dd3ded2112211652e6f6daf9d7"
+    },
+    {
+      "path": "src/cards/CMakeLists.txt",
+      "size": 413,
+      "sha256": "6f8a78ad533726d245aee72afbc2fb81d3458767c940760634d0f2586819c612"
+    },
+    {
+      "path": "src/cards/COPYING",
+      "size": 2139,
+      "sha256": "b52791df278b6e200bd3c996b01b235862b8b3db28f8d2d5ec904c15b57994f2"
+    },
+    {
+      "path": "src/cards/cards.c",
+      "size": 7419,
+      "sha256": "b099315a706b8d5a18c14a1d908caac31310245f19e69a900c2e27f3ab9efa17"
+    },
+    {
+      "path": "src/cards/cards.h",
+      "size": 1961,
+      "sha256": "5cbc04aa09fc78116af8f02c9c9c156d6b33bd3e14a516684fdb43d492053be2"
+    },
+    {
+      "path": "src/cards/cards.rc",
+      "size": 6513,
+      "sha256": "84b660207844da1e3d97725944ab244fbc8fea0230703fc271e7d936afc2f13d"
+    },
+    {
+      "path": "src/cards/cards.spec",
+      "size": 222,
+      "sha256": "e4e824211d6510620370c885b3bbb39720c2cac4b5d7af62dca09441820d1910"
+    },
+    {
+      "path": "src/cards/res/default/Background_1.bmp",
+      "size": 9142,
+      "sha256": "334fa6672fca30570dd1a13c05f78d9a3871bab0a0d2b6490b4c3bca2529ebe0"
+    },
+    {
+      "path": "src/cards/res/default/Background_10.bmp",
+      "size": 9142,
+      "sha256": "b8d03bf50487873ff6d1afd2e286d5b491e5bef5ad5f065bcde7d74c9a83e5d3"
+    },
+    {
+      "path": "src/cards/res/default/Background_11.bmp",
+      "size": 9142,
+      "sha256": "97eb73dac75b9e67cef130df59022e6d140923707940db240a0cf9687b1ef1d4"
+    },
+    {
+      "path": "src/cards/res/default/Background_12.bmp",
+      "size": 9142,
+      "sha256": "68f935ca008a6a243aedb7b2cc7a7a22d21f8eb726ad0bf0d0df3ee115614c51"
+    },
+    {
+      "path": "src/cards/res/default/Background_2.bmp",
+      "size": 9142,
+      "sha256": "3116a6007da9c50b76925a35bb515a0853097eda06cca2646b94a2ee1d603be9"
+    },
+    {
+      "path": "src/cards/res/default/Background_3.bmp",
+      "size": 9142,
+      "sha256": "581c8baee1582c802f015e921728be7abc5ad57e8af8237c3cd0125086d76f19"
+    },
+    {
+      "path": "src/cards/res/default/Background_4.bmp",
+      "size": 9142,
+      "sha256": "ddf2dbd62c6ad8a15af5584200fbb81ddd64efdd511c0fbde85825660b7ad8e0"
+    },
+    {
+      "path": "src/cards/res/default/Background_5.bmp",
+      "size": 9142,
+      "sha256": "a98377bcba2baed38977e48e77c9c0d41609d62738f0740b58912a3ce04c7ff9"
+    },
+    {
+      "path": "src/cards/res/default/Background_6.bmp",
+      "size": 9142,
+      "sha256": "de7f782e41992d9c76eed60feb84905f77ad911ef04f67182a69a9ffb2890c53"
+    },
+    {
+      "path": "src/cards/res/default/Background_7.bmp",
+      "size": 9142,
+      "sha256": "72c76ae2c503913b182187d146a343e62bf0d907416eb8dbaa40bb9c960d9c63"
+    },
+    {
+      "path": "src/cards/res/default/Background_8.bmp",
+      "size": 9142,
+      "sha256": "f406bd7dba6625e9f18ff27b3913433244b165af9e045d7c7906faecb52c602b"
+    },
+    {
+      "path": "src/cards/res/default/Background_9.bmp",
+      "size": 9142,
+      "sha256": "ea502f15788f41212bc0c9f8adcd4cc338817c0290e375896655087ead277c8d"
+    },
+    {
+      "path": "src/cards/res/default/Clubs_Ace.bmp",
+      "size": 9142,
+      "sha256": "db8a85a63b7475bef5d97ea877695f69de6407c616d7d5c26fa8f4b9842fdaf4"
+    },
+    {
+      "path": "src/cards/res/default/Clubs_Eight.bmp",
+      "size": 9142,
+      "sha256": "f9c7969f3abfcf82c8dc6a7f9be2684cace72c5b391e9aca929f28b7708c5525"
+    },
+    {
+      "path": "src/cards/res/default/Clubs_Five.bmp",
+      "size": 9142,
+      "sha256": "275339d87210f1d131fe15edf5e3750c7f19dfba7d66c176bc2b089a3fd35330"
+    },
+    {
+      "path": "src/cards/res/default/Clubs_Four.bmp",
+      "size": 9142,
+      "sha256": "785e86c7faeda172970cc7d2eea3af441ee75ccdb92f8630f26d45c07e63cfb2"
+    },
+    {
+      "path": "src/cards/res/default/Clubs_Jack.bmp",
+      "size": 9142,
+      "sha256": "740f829f25af4e1277ca4d6566546c80570d1f2a8da2ba5f43d6d109313ea70c"
+    },
+    {
+      "path": "src/cards/res/default/Clubs_King.bmp",
+      "size": 9142,
+      "sha256": "73c7854684480fbc7a336fb70d5bbc081b5b888ed5618220d2863467dfb15fa4"
+    },
+    {
+      "path": "src/cards/res/default/Clubs_Nine.bmp",
+      "size": 9142,
+      "sha256": "350f768762e67af3f9b5ca2e2ad5befb29acba0d3083b1d034dc3c86b358d915"
+    },
+    {
+      "path": "src/cards/res/default/Clubs_Queen.bmp",
+      "size": 9142,
+      "sha256": "af2cf5231920ee7f4463479dee9e724ba7bbb9023d19b4894a6431bf6fc4da0e"
+    },
+    {
+      "path": "src/cards/res/default/Clubs_Seven.bmp",
+      "size": 9142,
+      "sha256": "ea99cf64138c292317d4dc39d51e75472f75110a0c0c0b5b93d18a9bfa26b6ae"
+    },
+    {
+      "path": "src/cards/res/default/Clubs_Six.bmp",
+      "size": 9142,
+      "sha256": "0048777559b0ee6866a8114289ceeb3140d1fe00a531dcc04743a47fd9ad2bdc"
+    },
+    {
+      "path": "src/cards/res/default/Clubs_Ten.bmp",
+      "size": 9142,
+      "sha256": "489ff93f4cc7f8e1df2beecd4bb206f684539e8ccf62a996e356ac735e90ad94"
+    },
+    {
+      "path": "src/cards/res/default/Clubs_Three.bmp",
+      "size": 9142,
+      "sha256": "7bbca01105a61ec33fccb9d53c0be631f61a180b8c866f84c4406be825a85bb4"
+    },
+    {
+      "path": "src/cards/res/default/Clubs_Two.bmp",
+      "size": 9142,
+      "sha256": "26e6d7cc41aa6d0dbd30a4dc9dbc2ab6628ed7793029ae98d80a0a643e88ec6a"
+    },
+    {
+      "path": "src/cards/res/default/Diamonds_Ace.bmp",
+      "size": 9142,
+      "sha256": "99ec1f5adec76ec880f0dfe433ac084f974a7e93b78a77dd66cee09de04157c2"
+    },
+    {
+      "path": "src/cards/res/default/Diamonds_Eight.bmp",
+      "size": 9142,
+      "sha256": "830e76a2d0066abd2213b8c63ceabed31cbd81dc2327a38d1bd7158c4114a327"
+    },
+    {
+      "path": "src/cards/res/default/Diamonds_Five.bmp",
+      "size": 9142,
+      "sha256": "edabff33e22ccb72e0bbb4ae490371271f23bc27988ec204cb766292b156630f"
+    },
+    {
+      "path": "src/cards/res/default/Diamonds_Four.bmp",
+      "size": 9142,
+      "sha256": "6d77c6a578f2adbcb2f4c983aa6209ad20d1451322fe66718a709d2577de9fb2"
+    },
+    {
+      "path": "src/cards/res/default/Diamonds_Jack.bmp",
+      "size": 9142,
+      "sha256": "90df3d912215034b915a389a25c52a6a392a18d480503c2909866e608486761c"
+    },
+    {
+      "path": "src/cards/res/default/Diamonds_King.bmp",
+      "size": 9142,
+      "sha256": "f3321b68f1c852b61ed58984650730448871da3442415710dd9ab009d9aa7ecb"
+    },
+    {
+      "path": "src/cards/res/default/Diamonds_Nine.bmp",
+      "size": 9142,
+      "sha256": "48d4cd08d382b6869962026c118abc0c2348ae70b6b82d90ad0f37d024775ece"
+    },
+    {
+      "path": "src/cards/res/default/Diamonds_Queen.bmp",
+      "size": 9142,
+      "sha256": "1e1ef06d8a12d4f8fbdb8898887269dc7df7b8d4b60fa50c5855786aad0099e3"
+    },
+    {
+      "path": "src/cards/res/default/Diamonds_Seven.bmp",
+      "size": 9142,
+      "sha256": "fbbdc534b27bfac082708b9bd5b80e54b55e89d0f6268a6658bf9b6bb5ae2038"
+    },
+    {
+      "path": "src/cards/res/default/Diamonds_Six.bmp",
+      "size": 9142,
+      "sha256": "4aa8062827dad2c36a0e2d389a93daf8ea5f57fb1f9093c93b620d4dc1906663"
+    },
+    {
+      "path": "src/cards/res/default/Diamonds_Ten.bmp",
+      "size": 9142,
+      "sha256": "12a9799e76ddcf2bde6790d99f212c7519fea9717a960ea3d92c5b56268a5546"
+    },
+    {
+      "path": "src/cards/res/default/Diamonds_Three.bmp",
+      "size": 9142,
+      "sha256": "5bdaa97db8b54860a8d7f7bb60b5e2fbd12687d5c7d34b8c99bc2d95d8037139"
+    },
+    {
+      "path": "src/cards/res/default/Diamonds_Two.bmp",
+      "size": 9142,
+      "sha256": "5a80b01f35be49dcdf188da24160e1706165d3cb7c5d9e04b7f8072afd121505"
+    },
+    {
+      "path": "src/cards/res/default/FreeCard.bmp",
+      "size": 9142,
+      "sha256": "7a9d183580384eda3d2028a08cc67d24b0246b5e931a1c7c0d83ea9af33f7553"
+    },
+    {
+      "path": "src/cards/res/default/Hearts_Ace.bmp",
+      "size": 9142,
+      "sha256": "478bacf556275cd29881ece26f28b011fc8429b693f8073d3bbdf22749ce16a6"
+    },
+    {
+      "path": "src/cards/res/default/Hearts_Eight.bmp",
+      "size": 9142,
+      "sha256": "814c28459a449662d6eae52c79a7d9e10a09992c651f96288c5e2a483e366315"
+    },
+    {
+      "path": "src/cards/res/default/Hearts_Five.bmp",
+      "size": 9142,
+      "sha256": "2d2245d1cd94471b75ffe3ac79c50f7da9126b23f94aaf6227a39902e9235b16"
+    },
+    {
+      "path": "src/cards/res/default/Hearts_Four.bmp",
+      "size": 9142,
+      "sha256": "7952b1de0e09604f3b902586a0fcd52d25bbd6425d6a1fcc642d2f7c806c04fa"
+    },
+    {
+      "path": "src/cards/res/default/Hearts_Jack.bmp",
+      "size": 9142,
+      "sha256": "8fb12e39533972a012776a6aeb3cbccf66a9e167d0b0d0441b786f18fb86c85e"
+    },
+    {
+      "path": "src/cards/res/default/Hearts_King.bmp",
+      "size": 9142,
+      "sha256": "7026757985ceb21b79cff60704951d58e494dd1f9f9039a03db757493f2c7de6"
+    },
+    {
+      "path": "src/cards/res/default/Hearts_Nine.bmp",
+      "size": 9142,
+      "sha256": "56e1265b5a4ed49f33e5929cc30d15766a11f094fc1d65ec4d478e402423d1c0"
+    },
+    {
+      "path": "src/cards/res/default/Hearts_Queen.bmp",
+      "size": 9142,
+      "sha256": "427e2acea23953ba26e8752cc32ca20fb991d5d5de8703a5b95e7a2fd9412cac"
+    },
+    {
+      "path": "src/cards/res/default/Hearts_Seven.bmp",
+      "size": 9142,
+      "sha256": "1135a217e5f3a5dd9e193e0407f6ff1d4637d3530ed7a995dc6a59d6b79bff37"
+    },
+    {
+      "path": "src/cards/res/default/Hearts_Six.bmp",
+      "size": 9142,
+      "sha256": "d7c65ad68a963d16e83adfa9f07d1daadd3ca63cd80568e86bd8ce0cb4f0a7a3"
+    },
+    {
+      "path": "src/cards/res/default/Hearts_Ten.bmp",
+      "size": 9142,
+      "sha256": "a0c2abc8ed41a01c5211d30f5564792ea57748a8a46cf9781ea7cddc7fd24d81"
+    },
+    {
+      "path": "src/cards/res/default/Hearts_Three.bmp",
+      "size": 9142,
+      "sha256": "12143873804a75a2bbbea694d2a27bdd0cc1a3536cc62fec848b52168837bf22"
+    },
+    {
+      "path": "src/cards/res/default/Hearts_Two.bmp",
+      "size": 9142,
+      "sha256": "b1684afe2aa9a2d919b4e24a7b64e9720cfd3641c81e5116fd9d886c80738d3d"
+    },
+    {
+      "path": "src/cards/res/default/Joker.bmp",
+      "size": 9142,
+      "sha256": "e18db6e097cf8a27fd3c41fbf4398151a86296c95ca613cb07b6b2003b2e314c"
+    },
+    {
+      "path": "src/cards/res/default/OSign.bmp",
+      "size": 9142,
+      "sha256": "f1641f0546f98dd60cd3169ec95335dac9d4516589d90d8cf225830cce4e1473"
+    },
+    {
+      "path": "src/cards/res/default/Spades_Ace.bmp",
+      "size": 9142,
+      "sha256": "5425248f95953cef5996c2d19669e5b578e6ace7b1242b9d58c33a74786c1d9e"
+    },
+    {
+      "path": "src/cards/res/default/Spades_Eight.bmp",
+      "size": 9142,
+      "sha256": "e5246ce58ec6f00ed791037a8f28aeeecfafc1c3032c366b2314d227268223a7"
+    },
+    {
+      "path": "src/cards/res/default/Spades_Five.bmp",
+      "size": 9142,
+      "sha256": "7a1a2748f88b4e51613872b056c896850db41970457c45f5fffdb76a67be8bd2"
+    },
+    {
+      "path": "src/cards/res/default/Spades_Four.bmp",
+      "size": 9142,
+      "sha256": "9c94e90c98e619c05015ae2e8f8637390178379031cc6a799cd9ee56a36756f6"
+    },
+    {
+      "path": "src/cards/res/default/Spades_Jack.bmp",
+      "size": 9142,
+      "sha256": "47987784ad7e8115896e5201ae04f03e3083323be127a820dbabe314b2ba20f8"
+    },
+    {
+      "path": "src/cards/res/default/Spades_King.bmp",
+      "size": 9142,
+      "sha256": "be3bd91f7263fa0f153f045229ff7340450d131529f1d733da3a0e6e5fc2d2ef"
+    },
+    {
+      "path": "src/cards/res/default/Spades_Nine.bmp",
+      "size": 9142,
+      "sha256": "6cf35b5781bc87b0a8f70747bcd5543504dc39be8b4862828cc910a1cdb9cb94"
+    },
+    {
+      "path": "src/cards/res/default/Spades_Queen.bmp",
+      "size": 9142,
+      "sha256": "77f944c9d7192cb3f2393a69f881cf7efa2242897ea49aaddfcfcc01f338650b"
+    },
+    {
+      "path": "src/cards/res/default/Spades_Seven.bmp",
+      "size": 9142,
+      "sha256": "98ac8d450dbb51ee6caadb3aec9fb41cf3427af89d306a547f4142583340582c"
+    },
+    {
+      "path": "src/cards/res/default/Spades_Six.bmp",
+      "size": 9142,
+      "sha256": "4cb18685edc7a15f095b228d5eaa8223b656625e94ac5476359f3e029988b05e"
+    },
+    {
+      "path": "src/cards/res/default/Spades_Ten.bmp",
+      "size": 9142,
+      "sha256": "cc4de4396b6136cc2df255474f31635e7aea858d7b9c1681715be68b119c6000"
+    },
+    {
+      "path": "src/cards/res/default/Spades_Three.bmp",
+      "size": 9142,
+      "sha256": "a52209398f66003ffa1d4b30b7de96fe8a0f60baa7b91d73f3cb4079f2eeda9a"
+    },
+    {
+      "path": "src/cards/res/default/Spades_Two.bmp",
+      "size": 9142,
+      "sha256": "828ae57003027f0a9032d8527c0508e851a7a6bc8ee5a736b3e7113b6d46acf9"
+    },
+    {
+      "path": "src/cards/res/default/XSign.bmp",
+      "size": 9142,
+      "sha256": "7163d5cbe30985e1c978773e18396ee8131624f7ab570640d7646bf5d87ade6f"
+    },
+    {
+      "path": "src/shim/cards.def",
+      "size": 219,
+      "sha256": "678dc9aa772d076898108a3244800bfd5491d4366d879b5afb5799e0a578c45f"
+    },
+    {
+      "path": "src/shim/compat.h",
+      "size": 586,
+      "sha256": "2196fbdf04fcf62a8abdc19b417e3cf6ce9f2827df43896d07ab65f26a3517e1"
+    },
+    {
+      "path": "src/shim/reactos/version.rc",
+      "size": 132,
+      "sha256": "805a16e9cf25d5d8410b00010d72762f6e3b66e6dd12fcda5798ffaaed2d730f"
+    },
+    {
+      "path": "src/solitaire/CMakeLists.txt",
+      "size": 448,
+      "sha256": "bd4286eb91f7ea84f7a3df33d515fbb25ae5a37e6de03901a0217880cdbe94d7"
+    },
+    {
+      "path": "src/solitaire/ReadMe.txt",
+      "size": 391,
+      "sha256": "74f8b418a6fc198a997b3d2883a53ddb709ab6df52ceaada78d58fbde2ca8e54"
+    },
+    {
+      "path": "src/solitaire/lang/bg-BG.rc",
+      "size": 3556,
+      "sha256": "d1acb58768634551012eb5a362863e90bb2c7666a8c094a637f2fd50b59b9805"
+    },
+    {
+      "path": "src/solitaire/lang/ca-ES.rc",
+      "size": 3352,
+      "sha256": "15743b289ee19f27bbdaf20d2627827f239fe7bb0193a336c6e5774aa2ce09d3"
+    },
+    {
+      "path": "src/solitaire/lang/cs-CZ.rc",
+      "size": 3524,
+      "sha256": "740b919d4a5d31929556463f58d122a27a2f0369a5ae00c5fd27d3839ffe29d7"
+    },
+    {
+      "path": "src/solitaire/lang/de-DE.rc",
+      "size": 3344,
+      "sha256": "a0d8cf36983ae2954eef3c9887fb233c5367fef00f5285300107a8e4c3d71db4"
+    },
+    {
+      "path": "src/solitaire/lang/el-GR.rc",
+      "size": 3494,
+      "sha256": "9c037fabfccd603cc79fa3d40d5ca4e700dd192b6a8f97721b6c96e7c223be39"
+    },
+    {
+      "path": "src/solitaire/lang/en-US.rc",
+      "size": 3292,
+      "sha256": "8c438259b4271ee7ff732659b6651f0298313cb0e94649ab182d6fb0911152ff"
+    },
+    {
+      "path": "src/solitaire/lang/es-ES.rc",
+      "size": 3505,
+      "sha256": "9c0b4104a271dc7cedf572920350e6fd3678f29b35214b8b65522ec25a127e22"
+    },
+    {
+      "path": "src/solitaire/lang/eu-ES.rc",
+      "size": 3339,
+      "sha256": "eba682ab54ed9a997a0f50e34b4d944804509b113302df8fa7cf981709e0c227"
+    },
+    {
+      "path": "src/solitaire/lang/fr-FR.rc",
+      "size": 3358,
+      "sha256": "1285bcca962fd6ff5debe84506732bdb86423f12d4e404c5aae36d9a5a13b15e"
+    },
+    {
+      "path": "src/solitaire/lang/he-IL.rc",
+      "size": 3496,
+      "sha256": "89b97dce79c38e5e80ad431d1805fdc9703a407282fc7dd45ed166fdc0765882"
+    },
+    {
+      "path": "src/solitaire/lang/hr-HR.rc",
+      "size": 3317,
+      "sha256": "0d27a67a1dc7334af2b511449222c6d56fee0d6ca8a41b72cd77344c391877c7"
+    },
+    {
+      "path": "src/solitaire/lang/hu-HU.rc",
+      "size": 3380,
+      "sha256": "4b5ae1957112fcace2e968513b3696d95ea1c807b749727954117f21c74ba849"
+    },
+    {
+      "path": "src/solitaire/lang/id-ID.rc",
+      "size": 3372,
+      "sha256": "38f0876e48b03f8ed8ba7789e235e3c974d10645e8c9df2fa47eab67ec1ab268"
+    },
+    {
+      "path": "src/solitaire/lang/it-IT.rc",
+      "size": 3397,
+      "sha256": "5ad08d32ddd4fc9d99ddc5ee7cf6890e64c578e2b2797704a28d07186aa41536"
+    },
+    {
+      "path": "src/solitaire/lang/ja-JP.rc",
+      "size": 3531,
+      "sha256": "f735fa6d1a18d2eeea0c9efc81a0f824509a8aa5cb0fc2a4cebd967ccb0a802e"
+    },
+    {
+      "path": "src/solitaire/lang/ko-KR.rc",
+      "size": 3191,
+      "sha256": "0b2debb62702c98ac220428a0b4744b8981574832f3ff0ea3e8036a7f2ab3816"
+    },
+    {
+      "path": "src/solitaire/lang/lt-LT.rc",
+      "size": 3359,
+      "sha256": "f695331bc8faddbd5fbf763175f4639c349aca84e4d32c7d8483a8ab37d42f1f"
+    },
+    {
+      "path": "src/solitaire/lang/nl-NL.rc",
+      "size": 3318,
+      "sha256": "61adc12fc2db75705a4f96b85439db07783b282c70cf60dfb7fb1af87349fbce"
+    },
+    {
+      "path": "src/solitaire/lang/no-NO.rc",
+      "size": 3006,
+      "sha256": "f0868e536b2da1dfaf231d561cb0b67bb7dbf69bf47c08cae11af9a2e9bd9719"
+    },
+    {
+      "path": "src/solitaire/lang/pl-PL.rc",
+      "size": 3535,
+      "sha256": "2648bfd4d24d1f918eb9df9bfd8879419982b12e903e2460bf2318d3bef76b24"
+    },
+    {
+      "path": "src/solitaire/lang/pt-BR.rc",
+      "size": 3155,
+      "sha256": "d14902c0a590ab1470f0a97c21b868b66adf0c47faa7749240d7451ac10aff3a"
+    },
+    {
+      "path": "src/solitaire/lang/ro-RO.rc",
+      "size": 3455,
+      "sha256": "fabca57e322eb9b15cd908494343596c94a1db8c73eef4d4ccd761d3cde21462"
+    },
+    {
+      "path": "src/solitaire/lang/ru-RU.rc",
+      "size": 3416,
+      "sha256": "79877de296d996f951edc052e170fbe2b5aced95ad0ef94ed066aa764ab62e13"
+    },
+    {
+      "path": "src/solitaire/lang/sk-SK.rc",
+      "size": 3350,
+      "sha256": "569a57fe3fd5e1a9db15f3cdb79bee4d451c26be7129246b44ee151bfdd76a93"
+    },
+    {
+      "path": "src/solitaire/lang/sq-AL.rc",
+      "size": 3371,
+      "sha256": "05dc50266d0ff6a4a85513127b0213e7c961ebaaeac74f32fdff918243d9e359"
+    },
+    {
+      "path": "src/solitaire/lang/sv-SE.rc",
+      "size": 3032,
+      "sha256": "facf616a966d6394dc207164b53bd888fc15e87286d91ec8d7466c9cd2de3c25"
+    },
+    {
+      "path": "src/solitaire/lang/th-TH.rc",
+      "size": 3388,
+      "sha256": "058beb867e76209ac65324166fb6126bf6ddb076bf0996545666da7b15c334aa"
+    },
+    {
+      "path": "src/solitaire/lang/tr-TR.rc",
+      "size": 3547,
+      "sha256": "4988a3d189ee631a2f7047e4b56230288b1c93547639eb82e98a6638ab043b48"
+    },
+    {
+      "path": "src/solitaire/lang/uk-UA.rc",
+      "size": 3480,
+      "sha256": "9d2a2979e1ef22b0ae7ffc4520c9abc2c5509f3aac004f41f5a71ec20bbccd2e"
+    },
+    {
+      "path": "src/solitaire/lang/vi-VN.rc",
+      "size": 3401,
+      "sha256": "7518b018ae360cf2abe41e7b1d631374007adde82caecc1bbb71ea87ac3e3288"
+    },
+    {
+      "path": "src/solitaire/lang/zh-CN.rc",
+      "size": 3396,
+      "sha256": "3d9e4724d0b91ed682871c336e01cec50069c7d666d4a53c35016fc486d1f367"
+    },
+    {
+      "path": "src/solitaire/lang/zh-HK.rc",
+      "size": 3398,
+      "sha256": "ec27690941109a3ae9f4110d1b0da538a186acbfb2d8c52abc1b369d9f2b4ca2"
+    },
+    {
+      "path": "src/solitaire/lang/zh-TW.rc",
+      "size": 3418,
+      "sha256": "68e87f24607bc94a1a476d130ae3a8cf1ae589d99f6c35dd62670d1fee3f5275"
+    },
+    {
+      "path": "src/solitaire/resource.h",
+      "size": 1240,
+      "sha256": "fb0deb07aa1730b7ba4969934ab3a17c1467f12c8fdbcdb0942468073631123d"
+    },
+    {
+      "path": "src/solitaire/rsrc.rc",
+      "size": 2315,
+      "sha256": "24dc8e7b86ecfc05c69562285393c0931562b7da67c4ec4095c24f5d366ab73c"
+    },
+    {
+      "path": "src/solitaire/solcreate.cpp",
+      "size": 2658,
+      "sha256": "b5b33eb61ed4678bdc93260c07c5c95e98d1151909a4f612fb3383abb2590ee4"
+    },
+    {
+      "path": "src/solitaire/solgame.cpp",
+      "size": 13607,
+      "sha256": "761ab925848ff32e92994a4ac9c5388c6980908ea1df7e4205b3fc421c140b7f"
+    },
+    {
+      "path": "src/solitaire/solitaire.cpp",
+      "size": 22328,
+      "sha256": "daee22e2b471eabc4f4bf63b56bf8c412d0176228fc6ada31d67fcf2859f42ff"
+    },
+    {
+      "path": "src/solitaire/solitaire.h",
+      "size": 2829,
+      "sha256": "eaa8c5383587f34219ca45671205c2f4ad61ad881e60fdb205754dd9ebe0dfe4"
+    },
+    {
+      "path": "src/solitaire/solitaire.ico",
+      "size": 25214,
+      "sha256": "583d6c18d46147d6f797d4ebbe8621053dcdd6f06f2716863ad37d0dd3fb1e16"
+    },
+    {
+      "path": "src/solitaire/solundo.cpp",
+      "size": 4992,
+      "sha256": "47cc160020c13a6d0bdbde9eb074a04c76bf350e3eca8917614058581eb34c74"
+    }
+  ]
+}

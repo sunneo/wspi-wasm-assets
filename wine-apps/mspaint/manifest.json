@@ -1,0 +1,612 @@
+{
+  "program": "mspaint",
+  "version": "ReactOS mspaint（master，IEEE 無關）",
+  "build": {
+    "toolchain": "i686-w64-mingw32-g++（WSL Ubuntu-22.04）",
+    "cmd": "見 build.sh（可重現建置）",
+    "note": "使用 ReactOS ATL 標頭；缺的 SDK 標頭用 src/shim 的最小墊片（非 ReactOS 原檔）；執行期用 LoadLibrary 的 gdiplus／mapi32／hhctrl 不在資產內，PNG／JPG 開存與說明尚未驗證"
+  },
+  "license": "LGPL-2.0-or-later（COPYING.LIB 為全文；原始碼檔頭為準）",
+  "files": [
+    {
+      "path": "mspaint.exe",
+      "size": 507904,
+      "sha256": "72e36b3a766c40a2e67dda9f7241465c1e6c6b71fab8d402f04223872b182994"
+    },
+    {
+      "path": "COPYING.LIB",
+      "size": 25383,
+      "sha256": "b7993225104d90ddd8024fd838faf300bea5e83d91203eab98e29512acebd69c"
+    },
+    {
+      "path": "build.sh",
+      "size": 1647,
+      "sha256": "e148bef19d35fa991d95c28e4810abd24b250d7b7fac017d423f5282c74d95bf"
+    },
+    {
+      "path": "src/atl/atlalloc.h",
+      "size": 3877,
+      "sha256": "f7315a31b819a0dc2e075b233e51ad63dde1a996842fdc1aa4e94c84c6b73738"
+    },
+    {
+      "path": "src/atl/atlbase.h",
+      "size": 52056,
+      "sha256": "c0fa2f2176469fbbf285074bd353cdc770e590af916bf45a2ccb2cbccffcda02"
+    },
+    {
+      "path": "src/atl/atlcoll.h",
+      "size": 19873,
+      "sha256": "672790c1afe3ed8491b6ab71826945e6353eb72399d86a47275ef2a9b58f9e08"
+    },
+    {
+      "path": "src/atl/atlcom.h",
+      "size": 46552,
+      "sha256": "df4eeb1998be1c6457ae318215cb2e57a165eeff8eef1a0005c8a30fe48d8005"
+    },
+    {
+      "path": "src/atl/atlcomcli.h",
+      "size": 11799,
+      "sha256": "5948da07c9901f8dd1e629860011409699650d986d4d1e6d9e9c1e708f87d788"
+    },
+    {
+      "path": "src/atl/atlconv.h",
+      "size": 7529,
+      "sha256": "33bbda1b0d2805b3a7882fd593b547c26371d331aba27b096347f05f5cb8735e"
+    },
+    {
+      "path": "src/atl/atlcore.h",
+      "size": 6935,
+      "sha256": "906e2c5f23c1490c9e850488b53d7f059bf9fa73ed04513b5aecd412d7a0cc7f"
+    },
+    {
+      "path": "src/atl/atldef.h",
+      "size": 1126,
+      "sha256": "82669c6db4f8f3f5887077fc61bea15332f9e015b1ef16579031b345435609a6"
+    },
+    {
+      "path": "src/atl/atlexcept.h",
+      "size": 821,
+      "sha256": "7bbd3031a6e11bf4f121a79da8a9410ae302a73a28c3ce3e79fd19b76204e087"
+    },
+    {
+      "path": "src/atl/atlfile.h",
+      "size": 6907,
+      "sha256": "3e05074ebe719588d3f3526ecda712c241dece07499db0c6171b482d0bfbff0b"
+    },
+    {
+      "path": "src/atl/atlimage.h",
+      "size": 40521,
+      "sha256": "7b97e93175bd88c5d829d4b11c2678fd00aa185c514688c47babb134f3941414"
+    },
+    {
+      "path": "src/atl/atlmem.h",
+      "size": 1920,
+      "sha256": "a62983da3d84c105a7af6aed7e841d3f9bddeacc88a0d415be6b87161ead0a37"
+    },
+    {
+      "path": "src/atl/atlpath.h",
+      "size": 14421,
+      "sha256": "c74f96667fc8fd6ecd7f76bfba5d2c7d353c99d2bf35bd0bd5925b6c9b7624ab"
+    },
+    {
+      "path": "src/atl/atlsimpcoll.h",
+      "size": 9779,
+      "sha256": "7891a30a16d3a64e62defbd08c964883c124ae05b2173cdf49a3e613a15cf4fe"
+    },
+    {
+      "path": "src/atl/atlsimpstr.h",
+      "size": 15756,
+      "sha256": "2f5b6526f7100791a8c45ed90499e1590442c4d3147b7b0ea07a003f7fe3122a"
+    },
+    {
+      "path": "src/atl/atlstr.h",
+      "size": 3272,
+      "sha256": "da3dd41e48fc95d1d59e78de9c1c4fdff4fad2b8f8fad0a916f51173aed386dd"
+    },
+    {
+      "path": "src/atl/atlsync.h",
+      "size": 4388,
+      "sha256": "1062a352ea9a938202cd433f2104b7f0242cc2553d2f28204d90040296e6ae95"
+    },
+    {
+      "path": "src/atl/atltime.h",
+      "size": 15103,
+      "sha256": "bc44237a357e33e8ef9d3ab1a715540a4b6ed7d5e1286576938aff986572c8a2"
+    },
+    {
+      "path": "src/atl/atltrace.h",
+      "size": 9847,
+      "sha256": "a5c94c9d9c07ddc9b38678356aba33af45958c4a7bacff76ef168a1b32a2a611"
+    },
+    {
+      "path": "src/atl/atltypes.h",
+      "size": 12016,
+      "sha256": "6ecfb5e0442cb72eeb3347b63776d96a6e08503c583452e0e0d8cf403078175b"
+    },
+    {
+      "path": "src/atl/atlwin.h",
+      "size": 60045,
+      "sha256": "1cc0790cae2a6da444d8e46941e55e42f1644d60c606012add07e8db62c902e8"
+    },
+    {
+      "path": "src/atl/cstringt.h",
+      "size": 28537,
+      "sha256": "b2438ddd77a1e55b345e4fe4c6f5045ed0d65f3a11fb57ce33c4781ab00f7130"
+    },
+    {
+      "path": "src/atl/statreg.h",
+      "size": 24322,
+      "sha256": "e8050d5448bec3a8a0c220710db8877a027bfd5afac786363cdd03dbd700d4eb"
+    },
+    {
+      "path": "src/atlimagedx.h",
+      "size": 10739,
+      "sha256": "966d5227c9c8eae7cfb6d415579b154190709ef80d631bf86d7fdd6d4d7391ac"
+    },
+    {
+      "path": "src/canvas.cpp",
+      "size": 26566,
+      "sha256": "6daee4aeee5ef230a1098a1189a7720e274bb9ea21359200ea2b1781d074b1a2"
+    },
+    {
+      "path": "src/canvas.h",
+      "size": 4637,
+      "sha256": "46609a102d6c773cd8f8112e78a465d0bf9a32d702981bb7184b02a53ed9a9d4"
+    },
+    {
+      "path": "src/dialogs.cpp",
+      "size": 19758,
+      "sha256": "a8d93864ea4daab0334ad30cd5894a574f36bc69d1306e635a9ace29fcfc2ac9"
+    },
+    {
+      "path": "src/dialogs.h",
+      "size": 5080,
+      "sha256": "d79d6360992a5c100ddc2fd835bb15b2fa276c5e8101dd8a40b5b552a897e854"
+    },
+    {
+      "path": "src/dib.cpp",
+      "size": 18095,
+      "sha256": "e3300eda6178dafc21903eb0c0b6c3646cf0cc1f87d199e0d0687f9e669fd81e"
+    },
+    {
+      "path": "src/dib.h",
+      "size": 1778,
+      "sha256": "7bf5294e8054f9c3d8a9d70c9470efda07455b0a778b303456f3f9d1a8848964"
+    },
+    {
+      "path": "src/drawing.cpp",
+      "size": 22223,
+      "sha256": "26e2b3e5caa5d253f2d0ccd6302318b9ed5878c5169e286443e287321b19f05f"
+    },
+    {
+      "path": "src/drawing.h",
+      "size": 3119,
+      "sha256": "1eeec38f090ec398f6671f1ccb09b684d19ad0b05845467a962cc749b4824261"
+    },
+    {
+      "path": "src/fullscreen.cpp",
+      "size": 1792,
+      "sha256": "0cca9df570840e7e743aba916381405f8f1715c58554d4cceff9c2cca3cef550"
+    },
+    {
+      "path": "src/fullscreen.h",
+      "size": 1210,
+      "sha256": "c15555bffa241134419027ff3b5d8ab73693a380d925747e3edbf8f5b06fe8cc"
+    },
+    {
+      "path": "src/history.cpp",
+      "size": 8364,
+      "sha256": "3f618666efc3d7f87e1cef0237aed9992462ba5e1ba4ff8d053c9f03998d8327"
+    },
+    {
+      "path": "src/history.h",
+      "size": 1890,
+      "sha256": "0f3af71af137a96d0f63738b41583aab6ed2e020d3e058306d92095255ff9a0c"
+    },
+    {
+      "path": "src/img/airbrush.cur",
+      "size": 766,
+      "sha256": "db5bb9713ae83613086abec9e654a8b6819c157d5e077e3c26e936247bffcd53"
+    },
+    {
+      "path": "src/img/color.cur",
+      "size": 766,
+      "sha256": "d5cbf73fb3d32b54afe56297d0f481801783d5f0cf803d7ac33c90434b2429b5"
+    },
+    {
+      "path": "src/img/fill.cur",
+      "size": 766,
+      "sha256": "d8aab094ee72057acee57f6831a010e3c51e3c9055af2ba4a5c53bfc7eeff6d2"
+    },
+    {
+      "path": "src/img/fontstoolbar.bmp",
+      "size": 3126,
+      "sha256": "3b58ba1a24c8f806a69d6ccb0e72620a26a2b0146131933d4bfaf177b911c8b7"
+    },
+    {
+      "path": "src/img/handdrag.cur",
+      "size": 326,
+      "sha256": "48d35ba66a7abaa6454a743280bdffa7f5fc9df0e620e0136d8f428dc448f727"
+    },
+    {
+      "path": "src/img/horzskew.ico",
+      "size": 766,
+      "sha256": "08f4343cf49691b0bf746b4ea5b24bc1af98841df6df624df279bf90f99239d1"
+    },
+    {
+      "path": "src/img/horzstretch.ico",
+      "size": 766,
+      "sha256": "6f8da400cd7937bf09c3c0b1fa6de5608da2664a1472c0780ad278aae7810dff"
+    },
+    {
+      "path": "src/img/iconbar.bmp",
+      "size": 12342,
+      "sha256": "e73af9a48e5b0bc2124f6378be155564e0bd089e890ecca5a42b98eb7db1d235"
+    },
+    {
+      "path": "src/img/nontransparent.ico",
+      "size": 2526,
+      "sha256": "25db479425e0dd2f6135a3dd460066c4c0531126ab77566f38cf8c187d722104"
+    },
+    {
+      "path": "src/img/paint.ico",
+      "size": 22486,
+      "sha256": "d24f313a86a768270fbbb3fa356496405c123208924ce6d752ceed664950f1ac"
+    },
+    {
+      "path": "src/img/paint.svg",
+      "size": 28146,
+      "sha256": "a091f6560dbeb2a0582144a3c0e5666615f445028336fe9b56aa6dfc85f46d96"
+    },
+    {
+      "path": "src/img/pen.cur",
+      "size": 766,
+      "sha256": "1ed1b096978f3cebb379ca074dd4c7ae5545b532d46382073b75928ff8e1cb68"
+    },
+    {
+      "path": "src/img/transparency.xcf",
+      "size": 5975,
+      "sha256": "55b1704175d1966212bc700544b95e86d3a6d26e631ca64b20264b3876037271"
+    },
+    {
+      "path": "src/img/transparent.ico",
+      "size": 2526,
+      "sha256": "d04098e80a12c1011525ef20bc8bbb77eef3ff23a4bc17cff5ce2ee1fdd7f5e9"
+    },
+    {
+      "path": "src/img/vertskew.ico",
+      "size": 766,
+      "sha256": "70de6095569a478cd7402fc934f23ca9cc907bd7fd27fff9e68c87c6754b0fe5"
+    },
+    {
+      "path": "src/img/vertstretch.ico",
+      "size": 766,
+      "sha256": "4159de2d4c07989c524f78b79df00d61e7cf13dd9b244be3dd5727938b26cbc8"
+    },
+    {
+      "path": "src/img/zoom.cur",
+      "size": 766,
+      "sha256": "96f0a7971b53e91189ddb96aecfb306f5ac9c0b2865b369c18f27be7360ef663"
+    },
+    {
+      "path": "src/lang/bg-BG.rc",
+      "size": 13451,
+      "sha256": "dc1a74455edcfb884bcdec432fbc2a0ebebe3c56d95743896dde6f0c8277a0af"
+    },
+    {
+      "path": "src/lang/cs-CZ.rc",
+      "size": 11795,
+      "sha256": "0687d2160dc9d05a509aaf86a337eba69834b8a339c36fc7f16fd01c344cb65b"
+    },
+    {
+      "path": "src/lang/de-DE.rc",
+      "size": 11771,
+      "sha256": "d24445a56ff70f0440dac4f2dc42f0e81a44f9b536f74331f3f71a27f6e6b112"
+    },
+    {
+      "path": "src/lang/en-GB.rc",
+      "size": 11563,
+      "sha256": "c3fb4916c02b5b00fc836238cfdc6f5f99a13c5e629919a57ecf78b76836f4c0"
+    },
+    {
+      "path": "src/lang/en-US.rc",
+      "size": 11618,
+      "sha256": "6a61dea90747dfed18d9d877b52bb5a9d7e643d0484f8d14bb1596204af7ec19"
+    },
+    {
+      "path": "src/lang/es-ES.rc",
+      "size": 12137,
+      "sha256": "8243ac48948b42252491c15b3c666bcae6d74ade801989105af3d8268dd310dd"
+    },
+    {
+      "path": "src/lang/et-EE.rc",
+      "size": 11777,
+      "sha256": "9bf7e8a35e5d1d8f77ddc29d9c0440cb6185546eb35bd5831e1d88715c6a335e"
+    },
+    {
+      "path": "src/lang/eu-ES.rc",
+      "size": 11932,
+      "sha256": "91b5cca589559c1ae06e0ff4443fea81095a3e348b371a50536a76022bbbb2a6"
+    },
+    {
+      "path": "src/lang/fr-FR.rc",
+      "size": 12198,
+      "sha256": "edc5d0a8e696ec4120c8f557ac1f48b91a996f1ab26c354f9d30aea7182c7d61"
+    },
+    {
+      "path": "src/lang/he-IL.rc",
+      "size": 12184,
+      "sha256": "d15301f21c138bdb3b3a2f80e6fdbe51b811be619158ebe8ff704f5cbb9049ba"
+    },
+    {
+      "path": "src/lang/hr-HR.rc",
+      "size": 11799,
+      "sha256": "8c9e49be290caa7646383344561ee1f3b927140d8646d31eb4a86a77e23fc759"
+    },
+    {
+      "path": "src/lang/hu-HU.rc",
+      "size": 12145,
+      "sha256": "b5ddce791274e943221b8c1d474f6857fdd42ebfa6b06094a63424d60d1dea81"
+    },
+    {
+      "path": "src/lang/id-ID.rc",
+      "size": 11615,
+      "sha256": "558f989e12b0eaddec4d442db1a4d3bb83e61262e334008277f2ea358460b30c"
+    },
+    {
+      "path": "src/lang/it-IT.rc",
+      "size": 12025,
+      "sha256": "ed1094fc590666db5ecfee34fc863872c4f850ee73f9530842f34e4727a3e270"
+    },
+    {
+      "path": "src/lang/ja-JP.rc",
+      "size": 12671,
+      "sha256": "aadcb6b2b75538723809be07acc991922c52b248780514775a3870e6c523c6fa"
+    },
+    {
+      "path": "src/lang/nl-NL.rc",
+      "size": 11743,
+      "sha256": "6d7e3df84cb535ea41e4bcd8a942ad77ee325bbc04f16993eabe05e4127a5f28"
+    },
+    {
+      "path": "src/lang/no-NO.rc",
+      "size": 11634,
+      "sha256": "6c780ce7dd995ec3b20a2308fdc2761ae1f4ae735f2d3fde37a7a4d3bbb7c756"
+    },
+    {
+      "path": "src/lang/pl-PL.rc",
+      "size": 12099,
+      "sha256": "54907e92dfe090cec9ae0c5a1f97eac73973a17700477afeec0316a5479c7c67"
+    },
+    {
+      "path": "src/lang/pt-BR.rc",
+      "size": 11883,
+      "sha256": "944c3dfef71578eb6dac528456a075e79246b89f1310f14c8569a2c63856283a"
+    },
+    {
+      "path": "src/lang/pt-PT.rc",
+      "size": 11907,
+      "sha256": "a5ce493cb3f01b2a027339be077999fc26b4a61477faa2bc62ff382f59ea9fb9"
+    },
+    {
+      "path": "src/lang/ro-RO.rc",
+      "size": 12216,
+      "sha256": "d6f2a0dc364139d145c5d803c4f48a44d61de4d267689d01fccca115b49f83da"
+    },
+    {
+      "path": "src/lang/ru-RU.rc",
+      "size": 13978,
+      "sha256": "824efcea12718bbf0c403bfc1491d1a5ed4cc2e8ed91a0e4ebc886d5aee0f41a"
+    },
+    {
+      "path": "src/lang/sk-SK.rc",
+      "size": 11937,
+      "sha256": "38e03382d74bbd04eab53fd4bbe513f7082eb1dd1104178c0830ff6a89693cba"
+    },
+    {
+      "path": "src/lang/sq-AL.rc",
+      "size": 11710,
+      "sha256": "a804ce947680de776fef1f6d1b30ef61d022f3d313f9327fce259de6c9d00ce3"
+    },
+    {
+      "path": "src/lang/sv-SE.rc",
+      "size": 11738,
+      "sha256": "e68a3c5c7a0c6fe69ad8ae45792eb4b5267066983e0eccdb6ae4f36e77821ac2"
+    },
+    {
+      "path": "src/lang/tr-TR.rc",
+      "size": 12033,
+      "sha256": "ab87927746ee21d779598b676dadef4405ad2af2a9adeecb49cc54faf5d2edf1"
+    },
+    {
+      "path": "src/lang/uk-UA.rc",
+      "size": 13074,
+      "sha256": "0813c0976eba22025a3fefa9470867de9973bf07e9538cc03f5450624fc1d0c5"
+    },
+    {
+      "path": "src/lang/vi-VN.rc",
+      "size": 12368,
+      "sha256": "dda3081b7d248dc2c882e52d5f201736fbef4616d4f3a097828851079663131b"
+    },
+    {
+      "path": "src/lang/zh-CN.rc",
+      "size": 11844,
+      "sha256": "0a562547ed61ec002f090a2d481007689e87732f9445b03f94d77791015d5344"
+    },
+    {
+      "path": "src/lang/zh-HK.rc",
+      "size": 11748,
+      "sha256": "76e368b2b329a0cefe89c9c16583fa3b61e5f45955d9eb1eb880be6278c26cad"
+    },
+    {
+      "path": "src/lang/zh-TW.rc",
+      "size": 11761,
+      "sha256": "e62d7bd035cc3c9ac6a7409d45b61fdaa68221cc84771adb5a8a291cdd428243"
+    },
+    {
+      "path": "src/main.cpp",
+      "size": 46978,
+      "sha256": "e8cf1f03afcf594d5720eda89005dd5c9f9ff15efc2ae69f9a4ecedc140b708f"
+    },
+    {
+      "path": "src/main.h",
+      "size": 2563,
+      "sha256": "1eb51a3100ef60cac0a38dc39ced526b817a726f44b647387aa60891d3a55ad4"
+    },
+    {
+      "path": "src/miniature.cpp",
+      "size": 3555,
+      "sha256": "a2a305d03624add9da7da1899b2c3fd0c777475757b8e3a4f8222e5021861e7a"
+    },
+    {
+      "path": "src/miniature.h",
+      "size": 1584,
+      "sha256": "40e24e7d283992944e89dacba3240992dd774abe208ff0e0df800ff65895ae93"
+    },
+    {
+      "path": "src/mouse.cpp",
+      "size": 36013,
+      "sha256": "eb06d73f2868fd84eac44cc755501ff7cd7ad8f60041ea675cebc8108db87604"
+    },
+    {
+      "path": "src/mspaint.exe.manifest",
+      "size": 627,
+      "sha256": "79a7ed9ace99ac989125a11cf68ae3299f7b2d88d4e9b3eab675d03c6a704dec"
+    },
+    {
+      "path": "src/palette.cpp",
+      "size": 7083,
+      "sha256": "d2f4c0b1fc35f7d602d8c6cbd259f85c351445cda35862732d91d4a662138c8e"
+    },
+    {
+      "path": "src/palette.h",
+      "size": 2077,
+      "sha256": "db6b4ed1b8f4690bc9ffaeb5c3a6ab599b1914f1b9b4c27f8c9a905e4a882a27"
+    },
+    {
+      "path": "src/palettemodel.cpp",
+      "size": 3498,
+      "sha256": "74bc21e6e4d4579e4aaf2ce60bde2022bd80e0b3d4b1872034b2b7ded29a0a08"
+    },
+    {
+      "path": "src/palettemodel.h",
+      "size": 1021,
+      "sha256": "1ca553c7dcdfdadf3651bb94ac9ea6793314aeeaada1ebdee36556da3eb4db93"
+    },
+    {
+      "path": "src/precomp.h",
+      "size": 4007,
+      "sha256": "61d4aff7e71d58cbf4667c0232b088be3f3dfc83ecd7bfe641530c48c165f05c"
+    },
+    {
+      "path": "src/registry.cpp",
+      "size": 9893,
+      "sha256": "79b7708d408472858738c8012c1048b6f764cc637e704df28adb5cebe0e0c991"
+    },
+    {
+      "path": "src/registry.h",
+      "size": 1600,
+      "sha256": "04e78357dfbe3e4e8b9c033a63a54dd40630de55a7ced7637f6a577f2cb7bcab"
+    },
+    {
+      "path": "src/resource.h",
+      "size": 6320,
+      "sha256": "5cabde9c54149bea0279b6a7bb794364568ac4eda4bfcdb8a668b83b2184df1a"
+    },
+    {
+      "path": "src/rsrc.rc",
+      "size": 2953,
+      "sha256": "7dee483cf1117823bb077651a40d387e1b6c08c8a268fa0b530ed8aa3082224a"
+    },
+    {
+      "path": "src/selectionmodel.cpp",
+      "size": 13486,
+      "sha256": "98b68d57c5c0f4e2c9815eea0a76b289fd483665a3ab915d2f80461111da4f4b"
+    },
+    {
+      "path": "src/selectionmodel.h",
+      "size": 2412,
+      "sha256": "69c74c31fda6d85bfa81ddf4522c2008572369681982588494089a090475ee6c"
+    },
+    {
+      "path": "src/shim/compat.h",
+      "size": 2309,
+      "sha256": "05b3b3ddb7296bdc54f0737a805e36b3f284afe3cc2b8b88c5effafda4e6891b"
+    },
+    {
+      "path": "src/shim/debug.h",
+      "size": 495,
+      "sha256": "3540042fcd86e011cace68f38765ab622e4c02fa8cb878fba1b3b7cde1dfc4f4"
+    },
+    {
+      "path": "src/shim/mapi.h",
+      "size": 1137,
+      "sha256": "a2944561cb1db3899a61c13632429a5f3b37ec576f7ff916ebb50c0bd1dc82dc"
+    },
+    {
+      "path": "src/shim/pseh/pseh2.h",
+      "size": 684,
+      "sha256": "7adbf99e30df2992669f634f826566adeadea1ec339d381ade1dea2e6074f8bd"
+    },
+    {
+      "path": "src/shim/reactos/version.rc",
+      "size": 1222,
+      "sha256": "4a86c1296550619e5caa5db643b60bc5beadc0b5011e8404b189d46a7f9d6ee6"
+    },
+    {
+      "path": "src/shim/ui/CWaitCursor.h",
+      "size": 777,
+      "sha256": "77b74671b3d7fe4202e72a88f1601a1686b9a86a3a85040c26b6f58bbec87058"
+    },
+    {
+      "path": "src/sizebox.cpp",
+      "size": 3944,
+      "sha256": "1e5965bbe018f3cb0606b39d65f03dafb5e427963636f13a4395915dbba1b3ef"
+    },
+    {
+      "path": "src/sizebox.h",
+      "size": 591,
+      "sha256": "a714c6e7aa5ae44b5687e38ab8126ddace880eda41d610a5000296f7c7ccf3a6"
+    },
+    {
+      "path": "src/textedit.cpp",
+      "size": 13128,
+      "sha256": "22d084d59a26ce9caf46358843c492c5bcaa6d66cc7e4bbaa2bdab4fbcab37d3"
+    },
+    {
+      "path": "src/textedit.h",
+      "size": 4170,
+      "sha256": "726ff785c1075f27a959d3183e45af0fdc1850ff1b19ba7c77b90e1c8198497c"
+    },
+    {
+      "path": "src/toolbox.cpp",
+      "size": 6170,
+      "sha256": "b13d6d3f7319f39bac14d711eeceb0f858c9a3c1e4f8056e6d286e2be58c7144"
+    },
+    {
+      "path": "src/toolbox.h",
+      "size": 1947,
+      "sha256": "f796fdddf70857963835fcda9257cbfdee9fb950ca6f71b6f15e57883dab6912"
+    },
+    {
+      "path": "src/toolsettings.cpp",
+      "size": 15754,
+      "sha256": "2d00f75309c9c5e390d2fe2e895e23f10c824ecb693cb3d7fc35bc0786f98374"
+    },
+    {
+      "path": "src/toolsettings.h",
+      "size": 2399,
+      "sha256": "d31ba50e74c8a918a90dd47ca8b08d9f14cc3f8147ba44ad9c71912298137f7a"
+    },
+    {
+      "path": "src/toolsmodel.cpp",
+      "size": 8586,
+      "sha256": "d84ce30ca79206c2422f9cd2426a9ba4eb019d1c7bcd990180e76ced655968bd"
+    },
+    {
+      "path": "src/toolsmodel.h",
+      "size": 4974,
+      "sha256": "bdb723edbedd67351f225c3caa94259929305bd7ac6790adf00dc542c94493ef"
+    }
+  ]
+}

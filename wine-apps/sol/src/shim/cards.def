@@ -1,0 +1,8 @@
+; 墊片：取代 cards.spec 經 spec2def 產生的匯出表（stdcall 修飾名，連結時以 --kill-at 去掉 @N）。
+EXPORTS
+    WEP@4
+    cdtAnimate@20
+    cdtDraw@24
+    cdtDrawExt@32
+    cdtInit@8
+    cdtTerm@0

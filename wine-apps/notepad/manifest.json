@@ -1,0 +1,67 @@
+{
+  "program": "notepad",
+  "version": "Wine 10.0 programs/notepad（source）",
+  "build": {
+    "toolchain": "i686-w64-mingw32-gcc（WSL）",
+    "cmd": "sed 's/@PACKAGE_VERSION@/10.0/g' notepad.man.in > notepad.manifest && cp wine_debug_shim.h wine/debug.h && i686-w64-mingw32-windres -I. notepad.rc -O coff -o res.o && i686-w64-mingw32-gcc -Os -s -mwindows -I. -include wine/debug.h main.c dialog.c res.o -o notepad.exe -lcomdlg32 -lshell32 -lshlwapi -lgdi32 -ladvapi32 -lcomctl32 -luser32",
+    "note": "wine_debug_shim.h 為建置用墊片（除錯巨集空操作、GetDpiForWindow 固定 96、RtlUshortByteSwap 用內建函式）"
+  },
+  "license": "LGPL-2.1-or-later（COPYING.LIB）",
+  "files": [
+    {
+      "path": "notepad.exe",
+      "size": 126464,
+      "sha256": "151076040393240a7b3be4d09b9fb9c46ac33e99c7702410a1896536ce423ad0"
+    },
+    {
+      "path": "COPYING.LIB",
+      "size": 26434,
+      "sha256": "e237fa56668030e928551ddd60f05df5fe957f75eab874bbd017e085ed722e7c"
+    },
+    {
+      "path": "src/dialog.c",
+      "size": 39720,
+      "sha256": "5c6f52cd631e779328ae488dd599944a76cb3a5d36d52f3252a2d1d439846eb3"
+    },
+    {
+      "path": "src/dialog.h",
+      "size": 1851,
+      "sha256": "b87310f4ea9485626deb54deb217a3a290e0e0badd8633342a64d0754d70c990"
+    },
+    {
+      "path": "src/main.c",
+      "size": 29403,
+      "sha256": "b418c0c7f7b44ff281df10b5dcf5de2ed78d8cb7cb85673de927ba088b065c93"
+    },
+    {
+      "path": "src/main.h",
+      "size": 2511,
+      "sha256": "921cf2feb1ca15bb47cfd22ace50059bb351b54f68a9df4e0f074a6f4cdc11e2"
+    },
+    {
+      "path": "src/notepad.ico",
+      "size": 53938,
+      "sha256": "d48dbb279b79932b86112f82735267d1274c455d5e9f3aed1b46d43f6e80af5a"
+    },
+    {
+      "path": "src/notepad.man.in",
+      "size": 728,
+      "sha256": "bfffec5e83ea2666c2fbe9af0ca058b067bd3eeef7550b0c71cbadd58171004f"
+    },
+    {
+      "path": "src/notepad.rc",
+      "size": 6614,
+      "sha256": "2b2617490e8e25f23555dfb1559748a1909e14c444aa0c10d7b6e461a617f9aa"
+    },
+    {
+      "path": "src/notepad_res.h",
+      "size": 3004,
+      "sha256": "2f40f9fe5f1a4980248366c0bb4671fd5af3bf1bd10e5d5b507c5050080e4517"
+    },
+    {
+      "path": "src/wine_debug_shim.h",
+      "size": 446,
+      "sha256": "1bf554d6fb4a7160046bdb1c852ea58af700398c899fcd1add370b959750522c"
+    }
+  ]
+}

@@ -1,292 +1,292 @@
 {
- "schema": 1,
- "name": "wine-console",
- "wine": "10.0",
- "files": [
-  {
-   "path": "unix_min.wasm",
-   "size": 3053622,
-   "sha256": "b0ea0049a6548f80e09d24edc6a96aef7bdc6eea214802853449067275e9997b"
-  },
-  {
-   "path": "wsrv.wasm",
-   "size": 773607,
-   "sha256": "fa57867ee16e4055c56725d1a557967d53216001eab6fc5f7012b3d83d818092"
-  },
-  {
-   "path": "i386-windows/ntdll.dll",
-   "size": 3315648,
-   "sha256": "beb841099fc5e753a608d0337cb6746b731cddc1735559d3f0f3eb57331e64d7"
-  },
-  {
-   "path": "i386-windows/kernel32.dll",
-   "size": 1963615,
-   "sha256": "053f40c879531c95b48fd2df4ba70b7c987e8e127138f37d3f8374d42cf71235"
-  },
-  {
-   "path": "i386-windows/kernelbase.dll",
-   "size": 4708253,
-   "sha256": "6160653df626ccbb540086433a10b131de0ab7fe4ae11e196c9e6b63b70fd743"
-  },
-  {
-   "path": "i386-windows/msvcrt.dll",
-   "size": 3147057,
-   "sha256": "b3a252a365cfc07b656053bbe0886cca27b1a37b5fc32c8fc6c4b431a1d3793a"
-  },
-  {
-   "path": "i386-windows/tzres.dll",
-   "size": 36864,
-   "sha256": "79dd9ed3ba5ce0086b18d9b9c792fecf7b15e4c0e93e7bb52000016d9ad8c530"
-  },
-  {
-   "path": "i386-windows/apisetschema.dll",
-   "size": 69632,
-   "sha256": "125e32543a10d7784a22b3874c068740b495d1d1ac203c1314cfd4226b490e4e"
-  },
-  {
-   "path": "i386-windows/win32u.dll",
-   "size": 368557,
-   "sha256": "ee12a3e0a214d56df6a81a0217f5fd9c4af1ee2c57bed8054869994b9a882dfe"
-  },
-  {
-   "path": "i386-windows/user32.dll",
-   "size": 5688657,
-   "sha256": "2cfcde20f3b659828b1363114700d88c7f3960f37098b1fd7f1d70db3c720ba9"
-  },
-  {
-   "path": "i386-windows/gdi32.dll",
-   "size": 2554913,
-   "sha256": "750e3c03fb2d855f64923006832c752e337e997bf88c866de2ef2babc4cf65ff"
-  },
-  {
-   "path": "i386-windows/imm32.dll",
-   "size": 493905,
-   "sha256": "b88607e593a4251c152440f63a72c468f20fcad5e009443bfd9bd6afa4f461d9"
-  },
-  {
-   "path": "i386-windows/advapi32.dll",
-   "size": 1192460,
-   "sha256": "46a141ae7ef7df4d5b81eb8ab7be334b0499a0ba6aa5d09a142e7bba0a5679b3"
-  },
-  {
-   "path": "i386-windows/sechost.dll",
-   "size": 523082,
-   "sha256": "bdb701fdfc5b943ffcbbabd79c6dabb705fe9ce6647c0130dd4e5aa7243b4b8c"
-  },
-  {
-   "path": "i386-windows/rpcrt4.dll",
-   "size": 2688585,
-   "sha256": "65866321cefa9acd8024ddf3b1bc23062f1838d15339c3dec72f0615ad266349"
-  },
-  {
-   "path": "i386-windows/ucrtbase.dll",
-   "size": 3739396,
-   "sha256": "37e00a4caa7abd4bba7bc4d95938017b4c152b5fccebb5cf5b294e0664b1b6d9"
-  },
-  {
-   "path": "i386-windows/ole32.dll",
-   "size": 3747158,
-   "sha256": "8133673a4234c3384f113c7c138c638c90758659e18d3c66bc1b22a08e9afc83"
-  },
-  {
-   "path": "i386-windows/combase.dll",
-   "size": 1698818,
-   "sha256": "c0b46a1b0c4e592318bb6cd7c5b139dc5e2786896166062b9608d5842cf86670"
-  },
-  {
-   "path": "i386-windows/coml2.dll",
-   "size": 528948,
-   "sha256": "651775861a664b3ff7d0ca333df14eff685b4df8523fe660c13189877db5b8e0"
-  },
-  {
-   "path": "i386-windows/uxtheme.dll",
-   "size": 753701,
-   "sha256": "a5d2dee3a3bda0030eb64841f774c0d7be40cd6be6a5b5d1814f3b28122b5e7f"
-  },
-  {
-   "path": "i386-windows/comdlg32.dll",
-   "size": 1963019,
-   "sha256": "b0089f5c9d65b931390af8d4cef433d48b3c1e0c5bb6d9a0b68a37653619cf32"
-  },
-  {
-   "path": "i386-windows/winspool.drv",
-   "size": 705259,
-   "sha256": "286d6c74e84b6bd1ecf040978d60529cdf642a983a4c4e639740f0d9ed184903"
-  },
-  {
-   "path": "i386-windows/compstui.dll",
-   "size": 127694,
-   "sha256": "33928952e4b64adfcb2f82464c2087cf89f0562a5dd502a0fa81d80d8c83056c"
-  },
-  {
-   "path": "i386-windows/comctl32.dll",
-   "size": 5171253,
-   "sha256": "8b2827c00de682f9b3923ae7831a7daff11a92906acf158263cddfe436f8a570"
-  },
-  {
-   "path": "i386-windows/shell32.dll",
-   "size": 13574491,
-   "sha256": "8dc4fdb48627901a7a203c1b89b8f4dc5670f947f56f810cbded3fc7adf88a8a"
-  },
-  {
-   "path": "i386-windows/shcore.dll",
-   "size": 338524,
-   "sha256": "1ee112bf9e8e142c9f971635003d0630a5675f3ed38f56b42fc5769eed0d94bd"
-  },
-  {
-   "path": "i386-windows/shlwapi.dll",
-   "size": 1381143,
-   "sha256": "0bd050621a8c3245937d968c338657a47a0b72d288fc229c4d08449b3ce7b9bb"
-  },
-  {
-   "path": "nls/locale.nls",
-   "size": 771670,
-   "sha256": "a4683e84e4d55cbc95abb0aee99876e6ded86da8a818864f28733eeac9d48025"
-  },
-  {
-   "path": "nls/l_intl.nls",
-   "size": 5582,
-   "sha256": "e045c89e59d1c760252178c2432ff5227b1952d16b977275a1789e2b7daa29df"
-  },
-  {
-   "path": "nls/sortdefault.nls",
-   "size": 3379292,
-   "sha256": "8f92004f6d245648e98a5b6b206e8fdb3dfe6694251692590f5f9aae1552a943"
-  },
-  {
-   "path": "nls/normnfc.nls",
-   "size": 60578,
-   "sha256": "ab81cc1e451e99c25d5daf69cf2670f198ff7e1d56f98def6dafc994bfc2ab7d"
-  },
-  {
-   "path": "nls/c_1252.nls",
-   "size": 66082,
-   "sha256": "e2634ee32da7977d762d2d45be2053309ee718572a7d8bb0034180dc1b0b6b76"
-  },
-  {
-   "path": "nls/c_437.nls",
-   "size": 66594,
-   "sha256": "04d741575060dfcd57d8650f70e65db154944bae95e8dfbe058fadee639e21d0"
-  },
-  {
-   "path": "nls/c_20127.nls",
-   "size": 66082,
-   "sha256": "951a19ce0d3c785d12ea94cb28ce5c2c096d302e35b3fb3e8b35248a006435ba"
-  },
-  {
-   "path": "fonts/LiberationSans-Regular.ttf",
-   "size": 410712,
-   "sha256": "8d91388f1d3604b3b8ae0e3ee2d140e50cd6122f9214514f4aca772540a4076d"
-  },
-  {
-   "path": "fonts/LiberationSans-Bold.ttf",
-   "size": 414456,
-   "sha256": "ba0e0dc3f7aca5b0afbc31e800531ee43be3aa79ae35b2ef1f6470a9547765c4"
-  },
-  {
-   "path": "fonts/LiberationSans-Italic.ttf",
-   "size": 415816,
-   "sha256": "01f559e5c501d3d5777647c6a92b3ff37a4523bcf4f3b6e97ae052af567618b1"
-  },
-  {
-   "path": "fonts/LiberationSans-BoldItalic.ttf",
-   "size": 408996,
-   "sha256": "15c1068175252e4adee6d3721bf74064ffe437f679d9dbaeacd03fa7711a041b"
-  },
-  {
-   "path": "fonts/LiberationSerif-Regular.ttf",
-   "size": 393576,
-   "sha256": "29d12439831b7f59194efec85872f24f54eff05738933f9a860220d2abff88ba"
-  },
-  {
-   "path": "fonts/LiberationSerif-Bold.ttf",
-   "size": 370096,
-   "sha256": "446a4421f297698427170fd7db20e59169a4188baaaf940e9bea58af6341a723"
-  },
-  {
-   "path": "fonts/LiberationSerif-Italic.ttf",
-   "size": 375632,
-   "sha256": "c1830c433ab41379f1139fac388989d37c9f08c81e1bd643efdcc7946db30753"
-  },
-  {
-   "path": "fonts/LiberationSerif-BoldItalic.ttf",
-   "size": 376772,
-   "sha256": "36dd6965be8915f6d7efb259757f1f7546a7c6f72c53a20bbe4ae7092f2cd558"
-  },
-  {
-   "path": "fonts/LiberationMono-Regular.ttf",
-   "size": 319508,
-   "sha256": "6b3809450cf6253b36d157198dc15004a5fbade9abad5543c377feb7bb29139c"
-  },
-  {
-   "path": "fonts/LiberationMono-Bold.ttf",
-   "size": 307996,
-   "sha256": "29534b0aad22fa386843365da6f04102df8d6a076e06a2a5ce270f83dd1bf351"
-  },
-  {
-   "path": "fonts/LiberationMono-Italic.ttf",
-   "size": 281536,
-   "sha256": "b35c3fc2f2d607782bcac01367f419a4a36d0fc48b2115ce6d17498343c3086e"
-  },
-  {
-   "path": "fonts/LiberationMono-BoldItalic.ttf",
-   "size": 284068,
-   "sha256": "f9f61b3d7f06f2f3f79faa961d77395cf35ade72cdec8521d7e60397194774da"
-  },
-  {
-   "path": "fonts/DejaVuSans.ttf",
-   "size": 757076,
-   "sha256": "690243adfefe0ce154b547db6205794bd30ac4277275179517a90994f4980648"
-  },
-  {
-   "path": "fonts/DejaVuSans-Bold.ttf",
-   "size": 705684,
-   "sha256": "d1c3ff99f1e1ce1827a33efd4dad81f40babda06bff9e43bd7591c86662a287b"
-  },
-  {
-   "path": "fonts/NotoSansCJKtc-Regular.otf",
-   "size": 2986948,
-   "sha256": "9f72d181f40f6d24ae5d3e2952b31c69ccc4f5ddb7203ac04890d9775f0caeeb"
-  },
-  {
-   "path": "fonts/licenses/LICENSE-liberation.txt",
-   "size": 5756,
-   "sha256": "e4593eea6be55531c930388446f950ce97b5c730f5bc5dfd0167489402e91de4"
-  },
-  {
-   "path": "fonts/licenses/LICENSE-dejavu.txt",
-   "size": 3859,
-   "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9"
-  },
-  {
-   "path": "fonts/licenses/LICENSE-noto-cjk.txt",
-   "size": 14716,
-   "sha256": "5bb218343ded506b258d86186d460fc47d9b6b28f0e642cf32676c396b7df763"
-  },
-  {
-   "path": "prefix/system.reg",
-   "size": 1750812,
-   "sha256": "4eb7c1cb31d737795f34593dd82b4e452a7462c723c21a298d4e6aed427a4c21"
-  },
-  {
-   "path": "prefix/user.reg",
-   "size": 22708,
-   "sha256": "486db94a3fcad19ea4cc5a266e2859f22dc8ac004155deeca4aa208ef2a75d5a"
-  },
-  {
-   "path": "prefix/userdef.reg",
-   "size": 4026,
-   "sha256": "89205bb8f33e2677bb7d79006e5113d8d3e4f205083588de48f50abfc3e8c9a4"
-  },
-  {
-   "path": "prefix/boot_volatile_machine.reg",
-   "size": 348171,
-   "sha256": "603a170485c5694bf6b9befed354408590cccef663ee235f7e637e89052095bf"
-  },
-  {
-   "path": "prefix/boot_volatile_user.reg",
-   "size": 2589,
-   "sha256": "cc129cf77a2e3a94d0e46d84940002200803bd5399ed2be27c934e5f2e0ba2c1"
-  }
- ]
+  "schema": 1,
+  "name": "wine-console",
+  "wine": "10.0",
+  "files": [
+    {
+      "path": "unix_min.wasm",
+      "size": 3053641,
+      "sha256": "26a94b97775c28bb03aac34591ad354c8670df00f50ddddf772b3f32c569c6bf"
+    },
+    {
+      "path": "wsrv.wasm",
+      "size": 773607,
+      "sha256": "fa57867ee16e4055c56725d1a557967d53216001eab6fc5f7012b3d83d818092"
+    },
+    {
+      "path": "i386-windows/ntdll.dll",
+      "size": 3315648,
+      "sha256": "beb841099fc5e753a608d0337cb6746b731cddc1735559d3f0f3eb57331e64d7"
+    },
+    {
+      "path": "i386-windows/kernel32.dll",
+      "size": 1963615,
+      "sha256": "053f40c879531c95b48fd2df4ba70b7c987e8e127138f37d3f8374d42cf71235"
+    },
+    {
+      "path": "i386-windows/kernelbase.dll",
+      "size": 4708253,
+      "sha256": "6160653df626ccbb540086433a10b131de0ab7fe4ae11e196c9e6b63b70fd743"
+    },
+    {
+      "path": "i386-windows/msvcrt.dll",
+      "size": 3147057,
+      "sha256": "b3a252a365cfc07b656053bbe0886cca27b1a37b5fc32c8fc6c4b431a1d3793a"
+    },
+    {
+      "path": "i386-windows/tzres.dll",
+      "size": 36864,
+      "sha256": "79dd9ed3ba5ce0086b18d9b9c792fecf7b15e4c0e93e7bb52000016d9ad8c530"
+    },
+    {
+      "path": "i386-windows/apisetschema.dll",
+      "size": 69632,
+      "sha256": "125e32543a10d7784a22b3874c068740b495d1d1ac203c1314cfd4226b490e4e"
+    },
+    {
+      "path": "i386-windows/win32u.dll",
+      "size": 368557,
+      "sha256": "ee12a3e0a214d56df6a81a0217f5fd9c4af1ee2c57bed8054869994b9a882dfe"
+    },
+    {
+      "path": "i386-windows/user32.dll",
+      "size": 5688657,
+      "sha256": "2cfcde20f3b659828b1363114700d88c7f3960f37098b1fd7f1d70db3c720ba9"
+    },
+    {
+      "path": "i386-windows/gdi32.dll",
+      "size": 2554913,
+      "sha256": "750e3c03fb2d855f64923006832c752e337e997bf88c866de2ef2babc4cf65ff"
+    },
+    {
+      "path": "i386-windows/imm32.dll",
+      "size": 493905,
+      "sha256": "b88607e593a4251c152440f63a72c468f20fcad5e009443bfd9bd6afa4f461d9"
+    },
+    {
+      "path": "i386-windows/advapi32.dll",
+      "size": 1192460,
+      "sha256": "46a141ae7ef7df4d5b81eb8ab7be334b0499a0ba6aa5d09a142e7bba0a5679b3"
+    },
+    {
+      "path": "i386-windows/sechost.dll",
+      "size": 523082,
+      "sha256": "bdb701fdfc5b943ffcbbabd79c6dabb705fe9ce6647c0130dd4e5aa7243b4b8c"
+    },
+    {
+      "path": "i386-windows/rpcrt4.dll",
+      "size": 2688585,
+      "sha256": "65866321cefa9acd8024ddf3b1bc23062f1838d15339c3dec72f0615ad266349"
+    },
+    {
+      "path": "i386-windows/ucrtbase.dll",
+      "size": 3739396,
+      "sha256": "37e00a4caa7abd4bba7bc4d95938017b4c152b5fccebb5cf5b294e0664b1b6d9"
+    },
+    {
+      "path": "i386-windows/ole32.dll",
+      "size": 3747158,
+      "sha256": "8133673a4234c3384f113c7c138c638c90758659e18d3c66bc1b22a08e9afc83"
+    },
+    {
+      "path": "i386-windows/combase.dll",
+      "size": 1698818,
+      "sha256": "c0b46a1b0c4e592318bb6cd7c5b139dc5e2786896166062b9608d5842cf86670"
+    },
+    {
+      "path": "i386-windows/coml2.dll",
+      "size": 528948,
+      "sha256": "651775861a664b3ff7d0ca333df14eff685b4df8523fe660c13189877db5b8e0"
+    },
+    {
+      "path": "i386-windows/uxtheme.dll",
+      "size": 753701,
+      "sha256": "a5d2dee3a3bda0030eb64841f774c0d7be40cd6be6a5b5d1814f3b28122b5e7f"
+    },
+    {
+      "path": "i386-windows/comdlg32.dll",
+      "size": 1963019,
+      "sha256": "b0089f5c9d65b931390af8d4cef433d48b3c1e0c5bb6d9a0b68a37653619cf32"
+    },
+    {
+      "path": "i386-windows/winspool.drv",
+      "size": 705259,
+      "sha256": "286d6c74e84b6bd1ecf040978d60529cdf642a983a4c4e639740f0d9ed184903"
+    },
+    {
+      "path": "i386-windows/compstui.dll",
+      "size": 127694,
+      "sha256": "33928952e4b64adfcb2f82464c2087cf89f0562a5dd502a0fa81d80d8c83056c"
+    },
+    {
+      "path": "i386-windows/comctl32.dll",
+      "size": 5171253,
+      "sha256": "8b2827c00de682f9b3923ae7831a7daff11a92906acf158263cddfe436f8a570"
+    },
+    {
+      "path": "i386-windows/shell32.dll",
+      "size": 13574491,
+      "sha256": "8dc4fdb48627901a7a203c1b89b8f4dc5670f947f56f810cbded3fc7adf88a8a"
+    },
+    {
+      "path": "i386-windows/shcore.dll",
+      "size": 338524,
+      "sha256": "1ee112bf9e8e142c9f971635003d0630a5675f3ed38f56b42fc5769eed0d94bd"
+    },
+    {
+      "path": "i386-windows/shlwapi.dll",
+      "size": 1381143,
+      "sha256": "0bd050621a8c3245937d968c338657a47a0b72d288fc229c4d08449b3ce7b9bb"
+    },
+    {
+      "path": "nls/locale.nls",
+      "size": 771670,
+      "sha256": "a4683e84e4d55cbc95abb0aee99876e6ded86da8a818864f28733eeac9d48025"
+    },
+    {
+      "path": "nls/l_intl.nls",
+      "size": 5582,
+      "sha256": "e045c89e59d1c760252178c2432ff5227b1952d16b977275a1789e2b7daa29df"
+    },
+    {
+      "path": "nls/sortdefault.nls",
+      "size": 3379292,
+      "sha256": "8f92004f6d245648e98a5b6b206e8fdb3dfe6694251692590f5f9aae1552a943"
+    },
+    {
+      "path": "nls/normnfc.nls",
+      "size": 60578,
+      "sha256": "ab81cc1e451e99c25d5daf69cf2670f198ff7e1d56f98def6dafc994bfc2ab7d"
+    },
+    {
+      "path": "nls/c_1252.nls",
+      "size": 66082,
+      "sha256": "e2634ee32da7977d762d2d45be2053309ee718572a7d8bb0034180dc1b0b6b76"
+    },
+    {
+      "path": "nls/c_437.nls",
+      "size": 66594,
+      "sha256": "04d741575060dfcd57d8650f70e65db154944bae95e8dfbe058fadee639e21d0"
+    },
+    {
+      "path": "nls/c_20127.nls",
+      "size": 66082,
+      "sha256": "951a19ce0d3c785d12ea94cb28ce5c2c096d302e35b3fb3e8b35248a006435ba"
+    },
+    {
+      "path": "fonts/LiberationSans-Regular.ttf",
+      "size": 410712,
+      "sha256": "8d91388f1d3604b3b8ae0e3ee2d140e50cd6122f9214514f4aca772540a4076d"
+    },
+    {
+      "path": "fonts/LiberationSans-Bold.ttf",
+      "size": 414456,
+      "sha256": "ba0e0dc3f7aca5b0afbc31e800531ee43be3aa79ae35b2ef1f6470a9547765c4"
+    },
+    {
+      "path": "fonts/LiberationSans-Italic.ttf",
+      "size": 415816,
+      "sha256": "01f559e5c501d3d5777647c6a92b3ff37a4523bcf4f3b6e97ae052af567618b1"
+    },
+    {
+      "path": "fonts/LiberationSans-BoldItalic.ttf",
+      "size": 408996,
+      "sha256": "15c1068175252e4adee6d3721bf74064ffe437f679d9dbaeacd03fa7711a041b"
+    },
+    {
+      "path": "fonts/LiberationSerif-Regular.ttf",
+      "size": 393576,
+      "sha256": "29d12439831b7f59194efec85872f24f54eff05738933f9a860220d2abff88ba"
+    },
+    {
+      "path": "fonts/LiberationSerif-Bold.ttf",
+      "size": 370096,
+      "sha256": "446a4421f297698427170fd7db20e59169a4188baaaf940e9bea58af6341a723"
+    },
+    {
+      "path": "fonts/LiberationSerif-Italic.ttf",
+      "size": 375632,
+      "sha256": "c1830c433ab41379f1139fac388989d37c9f08c81e1bd643efdcc7946db30753"
+    },
+    {
+      "path": "fonts/LiberationSerif-BoldItalic.ttf",
+      "size": 376772,
+      "sha256": "36dd6965be8915f6d7efb259757f1f7546a7c6f72c53a20bbe4ae7092f2cd558"
+    },
+    {
+      "path": "fonts/LiberationMono-Regular.ttf",
+      "size": 319508,
+      "sha256": "6b3809450cf6253b36d157198dc15004a5fbade9abad5543c377feb7bb29139c"
+    },
+    {
+      "path": "fonts/LiberationMono-Bold.ttf",
+      "size": 307996,
+      "sha256": "29534b0aad22fa386843365da6f04102df8d6a076e06a2a5ce270f83dd1bf351"
+    },
+    {
+      "path": "fonts/LiberationMono-Italic.ttf",
+      "size": 281536,
+      "sha256": "b35c3fc2f2d607782bcac01367f419a4a36d0fc48b2115ce6d17498343c3086e"
+    },
+    {
+      "path": "fonts/LiberationMono-BoldItalic.ttf",
+      "size": 284068,
+      "sha256": "f9f61b3d7f06f2f3f79faa961d77395cf35ade72cdec8521d7e60397194774da"
+    },
+    {
+      "path": "fonts/DejaVuSans.ttf",
+      "size": 757076,
+      "sha256": "690243adfefe0ce154b547db6205794bd30ac4277275179517a90994f4980648"
+    },
+    {
+      "path": "fonts/DejaVuSans-Bold.ttf",
+      "size": 705684,
+      "sha256": "d1c3ff99f1e1ce1827a33efd4dad81f40babda06bff9e43bd7591c86662a287b"
+    },
+    {
+      "path": "fonts/NotoSansCJKtc-Regular.otf",
+      "size": 2986948,
+      "sha256": "9f72d181f40f6d24ae5d3e2952b31c69ccc4f5ddb7203ac04890d9775f0caeeb"
+    },
+    {
+      "path": "fonts/licenses/LICENSE-liberation.txt",
+      "size": 5756,
+      "sha256": "e4593eea6be55531c930388446f950ce97b5c730f5bc5dfd0167489402e91de4"
+    },
+    {
+      "path": "fonts/licenses/LICENSE-dejavu.txt",
+      "size": 3859,
+      "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9"
+    },
+    {
+      "path": "fonts/licenses/LICENSE-noto-cjk.txt",
+      "size": 14716,
+      "sha256": "5bb218343ded506b258d86186d460fc47d9b6b28f0e642cf32676c396b7df763"
+    },
+    {
+      "path": "prefix/system.reg",
+      "size": 1750812,
+      "sha256": "4eb7c1cb31d737795f34593dd82b4e452a7462c723c21a298d4e6aed427a4c21"
+    },
+    {
+      "path": "prefix/user.reg",
+      "size": 22708,
+      "sha256": "486db94a3fcad19ea4cc5a266e2859f22dc8ac004155deeca4aa208ef2a75d5a"
+    },
+    {
+      "path": "prefix/userdef.reg",
+      "size": 4026,
+      "sha256": "89205bb8f33e2677bb7d79006e5113d8d3e4f205083588de48f50abfc3e8c9a4"
+    },
+    {
+      "path": "prefix/boot_volatile_machine.reg",
+      "size": 348171,
+      "sha256": "603a170485c5694bf6b9befed354408590cccef663ee235f7e637e89052095bf"
+    },
+    {
+      "path": "prefix/boot_volatile_user.reg",
+      "size": 2589,
+      "sha256": "cc129cf77a2e3a94d0e46d84940002200803bd5399ed2be27c934e5f2e0ba2c1"
+    }
+  ]
 }

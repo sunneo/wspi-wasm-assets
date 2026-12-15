@@ -130,8 +130,8 @@
     },
     {
       "path": "i386-windows/shell32.dll",
-      "size": 13574491,
-      "sha256": "8dc4fdb48627901a7a203c1b89b8f4dc5670f947f56f810cbded3fc7adf88a8a"
+      "size": 13570806,
+      "sha256": "f407f1da23f033694d53f8fe846089dec95afd5fce51a069de33c1d6ff1d0745"
     },
     {
       "path": "i386-windows/shcore.dll",

@@ -1,0 +1,227 @@
+{
+  "program": "calc",
+  "version": "ReactOS Calc（Carlo Bramini，IEEE 運算版）",
+  "build": {
+    "toolchain": "i686-w64-mingw32-gcc（WSL Ubuntu-22.04）",
+    "cmd": "i686-w64-mingw32-windres -DLANGUAGE_EN_US resource.rc -O coff -o res.o && i686-w64-mingw32-gcc -Os -s -mwindows -I. winmain.c convert.c theme.c htmlhelp.c fun_ieee.c rpn_ieee.c utl_ieee.c res.o -o calc.exe -lcomctl32 -lshell32 -ladvapi32 -lgdi32 -luser32 -luxtheme -lm",
+    "note": "使用 IEEE 版運算（不用 MPFR）；resource.rc 拿掉引用 reactos/manifest_exe.rc 的一行"
+  },
+  "license": "LGPL-2.0-or-later（COPYING.LIB 為 LGPL-2.1 全文）",
+  "files": [
+    {
+      "path": "calc.exe",
+      "size": 150528,
+      "sha256": "7a0a3a5e9fc76285528c71bb9b83197036ba3473a45f0b91ff52fa6ec46dbc9e"
+    },
+    {
+      "path": "COPYING.LIB",
+      "size": 26530,
+      "sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551"
+    },
+    {
+      "path": "src/calc.h",
+      "size": 7354,
+      "sha256": "01e3053b67b166dd7bef5430df71a0e279107e42116dd13fa4f160195318b861"
+    },
+    {
+      "path": "src/convert.c",
+      "size": 30458,
+      "sha256": "ca13d67d944ecf7629d88567925af6190da9d269321e2dfd90da924619031e6d"
+    },
+    {
+      "path": "src/fun_ieee.c",
+      "size": 11511,
+      "sha256": "06f67e2da4f0da508f1f68011cda2de8f8efed79c6f8b0042e5b724ff95794f7"
+    },
+    {
+      "path": "src/htmlhelp.c",
+      "size": 1836,
+      "sha256": "94003afb7a426fcd4edbfa272014c75805a48e3dbeb0e7392d44282de3ab2bdf"
+    },
+    {
+      "path": "src/lang/bg-BG.rc",
+      "size": 33428,
+      "sha256": "40b8c7d322f99a62a2ae4280b7be8b51530fb7f8e8253bfd5a5530e11c9e3499"
+    },
+    {
+      "path": "src/lang/cs-CZ.rc",
+      "size": 31006,
+      "sha256": "35628f5b785c183d27a0bc5812e55080c8446084af0ac1620194b687afa35f2c"
+    },
+    {
+      "path": "src/lang/de-DE.rc",
+      "size": 30774,
+      "sha256": "acb5a269b714ebd3540e8832e0a3620a1701559e6c1e9b27171dfd2880a5c281"
+    },
+    {
+      "path": "src/lang/el-GR.rc",
+      "size": 31437,
+      "sha256": "955b057141482c6e91ddc0a13a3e39c3323bb721f1cf60e7c091a986d166da9a"
+    },
+    {
+      "path": "src/lang/en-US.rc",
+      "size": 30583,
+      "sha256": "37489ca01309723eb15d32326677b6633d80d2068316edbf21ddea556141abe4"
+    },
+    {
+      "path": "src/lang/es-ES.rc",
+      "size": 31049,
+      "sha256": "3c34b5c344e2b587a0e5eb3345487046aee323e35f3b96fecc21296d6c471879"
+    },
+    {
+      "path": "src/lang/fr-FR.rc",
+      "size": 30856,
+      "sha256": "ba89bc273e821d26ab52bb9878c44130ed39672296664fc04136ca7c50ddd12c"
+    },
+    {
+      "path": "src/lang/he-IL.rc",
+      "size": 31774,
+      "sha256": "0a6120a8f85780aa829e5ee68ed700b9302cd7332af25ad113805fd6afb32015"
+    },
+    {
+      "path": "src/lang/hu-HU.rc",
+      "size": 31441,
+      "sha256": "fa0c04dc81e6bc4e347f91f612fb43e3d45ff36fe57a9c22db6bc2bd5ce6c8b8"
+    },
+    {
+      "path": "src/lang/id-ID.rc",
+      "size": 30703,
+      "sha256": "53e2f321eaa478352f82af14fc38ba926d390c69b881403c10251667f99b567d"
+    },
+    {
+      "path": "src/lang/it-IT.rc",
+      "size": 30854,
+      "sha256": "38bbf64cc1a2fa8b190c15cc468786272a271c5db9c2cc12fa2362aafbd9f744"
+    },
+    {
+      "path": "src/lang/ja-JP.rc",
+      "size": 31553,
+      "sha256": "e234efb0b7dfb82b72d4a550d1abf7a45d8421b9cdf82ca7fc219c8d7f57c0d0"
+    },
+    {
+      "path": "src/lang/ko-KR.rc",
+      "size": 30685,
+      "sha256": "ecce76708722e6b8d45b0844dfbbf49d10409d1e95f9b6b53643b081792c238a"
+    },
+    {
+      "path": "src/lang/nl-NL.rc",
+      "size": 30746,
+      "sha256": "dba038f8d1ef28127b90fb539ca1d4d71d1d5a65ef756cbdcec7bbfd0e020fb2"
+    },
+    {
+      "path": "src/lang/no-NO.rc",
+      "size": 30621,
+      "sha256": "e72fdaae179bd0a5b5f0183ddf87114eae76b1886f6d860f4569557fa0e4b97d"
+    },
+    {
+      "path": "src/lang/pl-PL.rc",
+      "size": 30975,
+      "sha256": "1b2c989f2841c6bcfd3509cfece583fad7d78ce37fdc6734b2901b4829c011e3"
+    },
+    {
+      "path": "src/lang/pt-BR.rc",
+      "size": 30916,
+      "sha256": "8cc3763c0e52a792577469f18b27d4b02e1a10f8942d549ca4a451a0df4ff24e"
+    },
+    {
+      "path": "src/lang/pt-PT.rc",
+      "size": 30941,
+      "sha256": "cfc4977b771b929c4b39aa7296f6e6db9eaa2dbaed320ad3abe5f4657432c005"
+    },
+    {
+      "path": "src/lang/ro-RO.rc",
+      "size": 31342,
+      "sha256": "6693438f97c1abc53777756acebe36b18043850efd451e6776cde86cf17eeba3"
+    },
+    {
+      "path": "src/lang/ru-RU.rc",
+      "size": 33997,
+      "sha256": "9ac05739effc72d215f85f5566cdc8f8363bc9eda2f3df91c45a56b55d62ace9"
+    },
+    {
+      "path": "src/lang/sk-SK.rc",
+      "size": 31157,
+      "sha256": "37aaa74841124dbe111786264d2b81160add4d598ddc342087ce1c4d1d19e9ce"
+    },
+    {
+      "path": "src/lang/sq-AL.rc",
+      "size": 30743,
+      "sha256": "ee9214d0d924fa416f31cacb0bf5fecc19a79fde5262d121f87af4863aeacb57"
+    },
+    {
+      "path": "src/lang/sv-SE.rc",
+      "size": 30713,
+      "sha256": "d86c98f5d2eb725b978eccfd7254b2ab444e941399d825a0dad76afe81a35b12"
+    },
+    {
+      "path": "src/lang/th-TH.rc",
+      "size": 31940,
+      "sha256": "2a6164e8eee75596651fdf11f57c58ec19d2d92a69c9a872b6121d5772ab26db"
+    },
+    {
+      "path": "src/lang/tr-TR.rc",
+      "size": 30939,
+      "sha256": "384ccbb365c384b26c3fcd171fe8d734746be54b587f7a45bebf0a8d5c677f25"
+    },
+    {
+      "path": "src/lang/uk-UA.rc",
+      "size": 34005,
+      "sha256": "619742341384362ea2eeca1fe548d32180bae40fec246ae977ae3690eb019d98"
+    },
+    {
+      "path": "src/lang/vi-VN.rc",
+      "size": 31423,
+      "sha256": "48548d1e66ddc3f561e6f41ff4ff585640894a2f9e2989e0c94c1df0b4bd24bc"
+    },
+    {
+      "path": "src/lang/zh-CN.rc",
+      "size": 30922,
+      "sha256": "8fe62bf1ec4fd41be078bc0b7748dcfdf3b7f2c7f5c5f0e82f328a819974fa1e"
+    },
+    {
+      "path": "src/lang/zh-HK.rc",
+      "size": 30990,
+      "sha256": "e0ec9599d1f5a3306443fd56bffeb5e8e02b84056d9c302dd26cd703a2367b6a"
+    },
+    {
+      "path": "src/lang/zh-TW.rc",
+      "size": 30607,
+      "sha256": "89e000209b2027eb7e2336519aebac0dade2824812153f5012965b4606743392"
+    },
+    {
+      "path": "src/res/calc.ico",
+      "size": 25214,
+      "sha256": "975306a179d3929679fb240a20a88f937f152a583c493d4d0bfcef032dd45214"
+    },
+    {
+      "path": "src/resource.h",
+      "size": 16455,
+      "sha256": "8503cf860b90d1cdf1f7ac4f686ff33d3fc9f878d5e2df97f9241df71ca08b48"
+    },
+    {
+      "path": "src/resource.rc",
+      "size": 2792,
+      "sha256": "2099d2dc89401f31a8a91fa6a7d83d662391d179ff379e781a33cae879fbf7d0"
+    },
+    {
+      "path": "src/rpn_ieee.c",
+      "size": 12923,
+      "sha256": "7bac10203c0bbf9d26af62c9d85348b1378de87750056cc991add4efa2a404d4"
+    },
+    {
+      "path": "src/theme.c",
+      "size": 3405,
+      "sha256": "7fc2046f676569dc4767cf61d7c1c91d197a9022258859f55636067e2b2c1b6d"
+    },
+    {
+      "path": "src/utl_ieee.c",
+      "size": 3884,
+      "sha256": "270d1f803eeb7581ef32c40ba19cbf4b688f69e9f26d2e52a18c4dacd232c2c6"
+    },
+    {
+      "path": "src/winmain.c",
+      "size": 68902,
+      "sha256": "8711cd558f348d1728016c223bd17fa7973636f7840d27bd293e4e540affd411"
+    }
+  ]
+}
